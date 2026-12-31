@@ -1,0 +1,1166 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#164b3e"><title>마당집 스튜디오 · 내 전원주택 설계</title>
+<meta name="description" content="건축 1학년 설계 실습. 72㎡ 단층집의 평면과 외관을 직접 바꿔 보고, 두 설계안을 비교해 선택한 이유를 기록하세요.">
+<meta property="og:title" content="마당집 스튜디오 · 내 전원주택 설계">
+<meta property="og:description" content="남쪽 마당을 바라보는 방은 주방이 좋을까요, 작업실이 좋을까요? 평면과 입체 모형으로 두 안을 비교해 보세요.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='12' fill='%23144e40'/%3E%3Cpath d='M7 28V17l10-8 10 8v13H7m7 0V20h6v10m5-16h5l5 5v11h-8M30 22h2' stroke='white' fill='none' stroke-width='2'/%3E%3C/svg%3E"><style>*{box-sizing:border-box} :root{--green:#155848;--ink:#223c35;--line:#dfe6e1;--grey:#577067;--mint:#e7f3ea;--side:clamp(344px,27vw,410px);--hh:74px;font-family:Pretendard,"Segoe UI","Malgun Gothic",sans-serif;color:var(--ink);font-size:16px;letter-spacing:-.025em}body{margin:0;overflow:hidden;background:#f9fbf9}button,input,textarea,select{font:inherit;letter-spacing:inherit;color:inherit}button{cursor:pointer;display:inline-flex;border:none;background:transparent;align-items:center;justify-content:center;gap:7px;font-size:14px;font-weight:600;min-height:38px;min-width:36px;border-radius:9px;padding:0 10px;transition:background .12s}button:hover{background:#eff4ef}button:active{transform:translateY(1px)}button:disabled{opacity:.32;cursor:default}button.on{background:var(--green);color:white}svg{flex-shrink:0}input,textarea{outline-color:#277860}button:focus-visible{outline:2px solid #d47b39;outline-offset:2px}header,main,.brand,.project,.floater,.row,footer,nav{display:flex;align-items:center}header{height:var(--hh);position:relative;z-index:5;gap:6px;padding:0 24px;background:white;border-bottom:1px solid var(--line)}.brand{font-weight:800;gap:11px;font-size:21px;white-space:nowrap;letter-spacing:-1px}.project{margin-left:21px;padding-left:23px;border-left:1px solid #d6dfdb;height:28px}.project input{border:0;background:none;padding:4px;font-size:16px;font-weight:600;width:134px}.project button{color:var(--grey);padding:0;min-width:24px}.framed,.primary,.secondary{padding:0 16px;min-height:41px}.framed{border:1px solid #d5ddd8;background:white}header .framed{margin-left:9px}.primary{color:white;background:var(--green)}.primary:hover,button.on:hover{background:#0c493b}.secondary{color:var(--green);background:var(--mint)}.grow{flex:1}main{height:calc(100dvh - var(--hh));align-items:stretch}#stage{position:relative;flex:1;overflow:hidden;min-width:0;background:radial-gradient(ellipse at 50% 38%,#f6f8f1,#e5ece7 85%)}#stage:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#b4c5bc 0.75px,transparent .9px);background-size:18px 18px;opacity:.56}#view{width:100%;height:100%;display:block;position:relative;touch-action:none;cursor:grab;filter:drop-shadow(0 16px 14px rgba(42,65,53,.12))}#view:active{cursor:grabbing}#stage.walk{background:linear-gradient(#afcfd9,#e0edeb 48%,#a0b37b 49%,#819661)}#stage.walk:before{display:none}.floater{position:absolute;gap:2px;background:#fffffffa;border:1px solid #d8e0db;box-shadow:0 3px 12px #254c3910,0 1px 3px #23382b08;padding:4px;border-radius:13px;white-space:nowrap}#views{top:22px;left:50%;transform:translateX(-50%)}#views button{padding:0 15px;min-height:39px}#plans{left:22px;top:22px}#plans button{padding:0 12px}#plans .on{background:#e1eee6;color:#134f3f}#tools{right:23px;bottom:23px;flex-direction:column}#tools button{min-height:39px}#tools button:nth-child(3){border-top:1px solid #e5ebe8;border-radius:0}#visual{bottom:23px;left:22px}#visual button{min-height:35px;padding:0 13px}#visual .on{color:#134f3f;background:#e0efe6}#compass{position:absolute;top:30px;right:32px;text-align:center;font-size:14px;font-weight:bold;pointer-events:none}#compass svg{display:block;margin:3px auto}#hints{pointer-events:none;position:absolute;right:93px;bottom:37px;color:#4a6459;font-size:14px;display:flex;align-items:center;gap:5px;text-shadow:0 0 4px white}#toast{position:absolute;bottom:86px;left:50%;background:#193b33f2;color:white;padding:12px 17px;transform:translateX(-50%);text-align:center;border-radius:10px;display:none;max-width:92%;width:max-content;font-size:14px;pointer-events:none;z-index:6}#steps{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;white-space:nowrap}#steps button{background:#fff;box-shadow:0 2px 8px #16352426;min-height:45px;min-width:45px;touch-action:none}
+aside{width:var(--side);display:flex;flex-direction:column;min-height:0;border-left:1px solid var(--line);background:white;position:relative;z-index:1}nav{border-bottom:1px solid var(--line);padding:4px 13px 0}nav button{border-radius:0;border-bottom:3px solid transparent;flex:1;color:#66776e;font-size:15px;min-height:70px;padding:8px 3px;flex-direction:column;gap:5px}nav button.current{border-color:var(--green);color:var(--green);font-weight:800}#pane{flex:1;overflow:auto;padding:21px 23px 25px;scrollbar-width:thin;scrollbar-color:#d5dfd7 transparent}h1,h2,h3,p{margin:0}h1{font-size:21px;letter-spacing:-.05em;margin-bottom:8px}h2{font-size:19px}h3{font-size:15px;font-weight:750;margin-bottom:12px}p,.caption{font-size:14px;line-height:1.62;color:var(--grey);word-break:keep-all}.row{gap:8px;justify-content:space-between}.section{margin-top:21px;padding-top:19px;border-top:1px solid #e5eae6}.section.first{margin-top:16px;padding-top:0;border:0}.section h3 small{float:right;font-size:14px;color:var(--green);font-weight:600}.choices{display:grid;gap:7px;grid-template-columns:repeat(var(--n,3),minmax(0,1fr))}.choices button{border:1px solid #d8e1db;padding:8px 1px;min-height:38px;font-weight:500;word-break:keep-all}.choices button.active,.active.chosen{border-color:var(--green);color:var(--green);background:#eff7f1;box-shadow:0 0 0 .6px var(--green);font-weight:700}.swatch,.shape{flex-direction:column;position:relative;gap:5px;font-size:14px}.choices .swatch{padding:5px 5px 7px;line-height:1.2}.swatch span{border-radius:5px;width:100%;height:44px;border:1px solid #0000000c;display:block}.swatch.active span:after{content:'✓';font-size:13px;background:var(--green);color:white;position:absolute;top:9px;right:9px;border-radius:50%;width:19px;height:19px;line-height:19px}.shape svg{width:65px;height:40px}.range{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin:18px 0 8px;gap:6px}.range output{font-weight:700;color:var(--green)}input[type=range]{display:block;accent-color:var(--green);width:100%;cursor:pointer;margin:0;height:17px}.check{display:flex;justify-content:space-between;align-items:center;min-height:40px;font-size:15px;font-weight:550;cursor:pointer}.check input{appearance:none;margin:0;background:#d6e0d9;border-radius:15px;width:40px;height:23px;cursor:pointer;padding:3px}.check input:checked{background:var(--green)}.check input:before{content:'';display:block;width:17px;height:17px;border-radius:50%;box-shadow:0 1px 3px #0002;background:white;transition:transform .18s}.check input:checked:before{transform:translateX(17px)}.hint{padding:14px 15px;background:#eff5ef;color:#39594f;border-radius:10px;font-size:14px;line-height:1.65;margin-top:18px;word-break:keep-all}.hint b{display:block;margin-bottom:3px;color:#20594a}footer{border-top:1px solid var(--line);padding:16px 22px;justify-content:space-between;background:#fbfcfa;font-size:14px;gap:5px}footer b{font-size:16px;margin-left:5px}#pane .primary,#pane .secondary{width:100%;margin-top:12px}.open aside{display:none}.wide{width:100%}.move{padding-top:14px}.move button{font-size:14px;padding:4px 8px;border:1px solid var(--line);min-height:35px;margin:2px}.move .active{background:#e2efe6;color:#144b38;border-color:#568275}dialog{border:none;border-radius:18px;color:inherit;box-shadow:0 16px 80px #12261f2e;width:min(540px,94vw);max-height:90dvh;padding:24px}dialog::backdrop{background:#102d2461;backdrop-filter:blur(3px)}dialog.wider{width:min(1060px,95vw)}dialog h2{font-size:22px}dialog h3{margin:18px 0 6px}dialog p{font-size:15px;margin-top:9px}dialog .row{flex-wrap:wrap}dialog input,textarea{width:100%;border:1px solid #c8d6ce;padding:12px;border-radius:8px;resize:vertical;margin:8px 0}dialog .framed,dialog .primary{margin-top:10px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:16px}.twocol img{display:block;width:100%;border-radius:8px;background:#eef2ec}.twocol p{font-size:14px;white-space:pre-wrap}.walk #hints,.walk #visual,.walk #compass{display:none}.walk #tools button:nth-child(-n+2){display:none}.walk #steps{bottom:22px}.walk #steps button{padding:0 12px}.walk #plans{display:none}
+@media(max-width:1160px){#hints{display:none}#views button{padding:0 11px}#pane{padding:18px}#plans{top:81px;left:15px}#visual{left:15px;bottom:15px}#tools{right:15px;bottom:15px}#compass{right:20px}.project{padding-left:12px;margin-left:12px}header{padding:0 15px;gap:3px}}
+@media(max-width:920px){:root{--side:310px;--hh:62px}#pane{padding:15px}#tabs button{min-height:58px;font-size:14px}.brand{font-size:18px}.brand svg{width:35px}.project{display:none}.framed,.primary{padding:0 10px}#views button{padding:0 10px;gap:4px}#compass{top:88px}#views{top:12px}#plans{top:70px}#visual button{padding:0 8px}#tools button{min-height:33px;min-width:33px;padding:0 6px}.swatch{font-size:13px}.walk #steps{left:10px;transform:none}.walk #steps button{padding:0 6px;min-width:38px}#pane .section{margin-top:14px;padding-top:12px}#pane .first{padding-top:0}}
+@media(max-width:740px),(orientation:portrait) and (max-width:1024px){:root{--hh:56px}header{padding:0 10px}header button{padding:0 5px;min-width:30px}header .framed,header .primary{padding:0 9px;min-height:35px}header span{display:none}header .framed{margin:0}.brand{font-size:17px;gap:6px}.brand svg{width:31px}main{flex-direction:column}#stage{flex:0 0 50%;min-height:240px}.open #stage{flex:1}aside{width:100%;flex:1;border:0;border-top:1px solid var(--line)}#tabs{padding:0 8px}#tabs button{min-height:44px;flex-direction:row}#pane{padding:13px 17px}#pane h1{font-size:18px}#views button{min-height:31px;padding:0 9px}#views{top:9px}#plans{top:55px;left:9px}#plans button{min-width:26px;padding:0 7px;min-height:29px}#visual button{min-height:28px}#visual{left:9px;bottom:9px}#tools{bottom:9px;right:9px}#tools button{min-width:30px;min-height:31px}#compass{right:13px;top:56px}footer{display:none}.twocol{gap:7px}dialog{padding:15px}.twocol p{font-size:13px}.walk #steps button{min-height:37px;min-width:35px}.walk #steps{bottom:9px}#toast{font-size:13px;bottom:58px}#pane .shape svg{width:62px;height:36px}}
+@media(max-width:440px){.brand{font-size:16px}#views button{padding:0 8px;font-size:14px}#views svg{width:16px}.brand svg{width:27px}header button[data-a=help]{display:none}#views{gap:0}#plans button{font-size:13px}#visual button{font-size:13px}#tabs button{padding:3px 0}.twocol{grid-template-columns:1fr}.twocol img{max-height:28dvh;object-fit:contain}.walk #steps{gap:2px}}
+@media(max-height:540px) and (orientation:landscape){:root{--hh:46px;--side:275px}main{flex-direction:row}aside{width:var(--side);flex:none}#stage{flex:1}#tabs button{min-height:39px;flex-direction:row}#tabs svg{display:none}footer{display:none}#tools button{min-height:26px}#plans{top:54px}#pane{padding:12px}#views button{min-height:30px}#views svg{display:none}#plans button{min-height:27px}.choices button{font-size:13px}}
+#pane .row .secondary{width:auto;margin:0 0 6px;font-size:14px;min-height:34px;padding:0 12px}.row h1{white-space:nowrap}.walk #views{left:50%}#pane .choices button{line-height:1.25}#pane .choices .shape{padding:9px 1px}@media(min-width:1161px) and (max-width:1245px){#plans button{padding:0 7px}#views button{padding:0 11px}}
+
+header button[data-a=help]{color:#155848;background:#eaf5ec;display:inline-flex;white-space:nowrap}
+header button[data-a=help]:hover{background:#d9ebde}
+#dialog h2{line-height:1.35;word-break:keep-all}
+#dialog p{word-break:keep-all;overflow-wrap:anywhere;line-height:1.6}
+#dialog .lesson{background:#eaf4ec;border-radius:12px;padding:15px 17px;margin:12px 0 16px}
+#dialog .lesson strong{font-size:18px;line-height:1.45;display:block;word-break:keep-all}
+#dialog .lesson p{margin:6px 0 0}
+
+#dialog .lessonsteps{padding-left:22px;line-height:1.65;font-size:15px;word-break:keep-all}
+#dialog .lessonsteps li{padding:0 0 8px 4px}
+#dialog .lessonsteps li::marker{color:#155848;font-weight:700}
+#dialog .lessonbuttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#dialog .lessonbuttons button{margin:0}
+
+#dialog .netwarn{font-weight:700;color:#904d19}
+@media(max-width:1000px){header button[data-a=help] span{display:none}}
+@media(max-width:440px){header{gap:2px;padding:0 7px}header .brand{letter-spacing:-1.1px}header .primary,header .framed{padding:0 7px}}
+@media(max-width:359px){header .brand svg{display:none}header button{min-width:28px;padding:0 3px}header .brand{font-size:15px}}
+</style></head>
+<body>
+<header>
+ <div class="brand"><svg width="41" height="41" viewBox="0 0 42 42" fill="none"><rect width="42" height="42" rx="12" fill="#144e40"/><path d="M7 28V17l10-8 10 8v13H7m7 0V20h6v10m5-16h5l5 5v11h-8M30 22h2" stroke="#fff9ea" stroke-linejoin="round" stroke-width="1.9"/></svg>마당집 스튜디오</div>
+ <div class="project"><input id="title" value="나무 곁의 집" maxlength="24" aria-label="작품 이름"><button data-a="rename" aria-label="작품 이름 수정" data-i="pen"></button></div>
+ <div class="grow"></div>
+ <button data-a="undo" id="undo" data-i="undo" title="실행 취소 (Ctrl+Z)"></button><button data-a="redo" id="redo" data-i="redo" title="다시 실행 (Ctrl+Y)"></button>
+ <button data-a="help" data-i="help" title="1학년 실습 및 사용법"><span>1학년 실습</span></button>
+ <button data-a="compare" class="framed" data-i="compare" title="두 안 비교"><span>두 안 비교</span></button>
+ <button data-a="save" class="primary" data-i="save" title="저장 및 제출"><span>작품 저장</span></button>
+</header>
+<main>
+ <section id="stage">
+  <canvas id="view" aria-label="전원주택 모형. 드래그하여 회전하거나 평면에서 가구를 이동하세요."></canvas>
+  <div id="views" class="floater"></div>
+  <div id="plans" class="floater"></div>
+  <div id="compass"></div>
+  <div id="tools" class="floater"><button data-a="plus" data-i="plus" title="확대"></button><button data-a="minus" data-i="minus" title="축소"></button><button data-a="fit" data-i="fit" title="기본 시점"></button><button data-a="expand" data-i="expand" title="화면 넓히기"></button></div>
+  <div id="hints"></div>
+  <div id="visual" class="floater"></div>
+  <div id="steps"></div>
+  <div id="toast" role="status"></div>
+ </section>
+ <aside><nav id="tabs"></nav><div id="pane"></div><footer id="total"></footer></aside>
+</main>
+<dialog id="dialog"></dialog><input type="file" accept=".json,application/json" id="load" hidden>
+<script>
+// Metric model geometry, material sampling and depth-buffered rendering
+const PI=Math.PI, sin=Math.sin,cos=Math.cos, max=Math.max,min=Math.min,abs=Math.abs,clamp=(x,l,h)=>max(l,min(h,x)), rgb=c=>parseInt(c.slice(1),16)
+const sub=(a,b)=>a.map((x,i)=>x-b[i]),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x],unit=a=>a.map(k=>k/(Math.hypot(...a)||1))
+const texture=new Map()
+function tile(t){
+ if(!t||texture.has(t))return texture.get(t)
+ const arr=new Int8Array(512*512)
+ let seed=32,rd=()=>((seed=seed*16807%2147483647)/2147483647)-.5
+ for(let j=0;j<512;j++)for(let i=0;i<512;i++){
+  let k=0, y=j,x=i,r=rd(), grain=sin(.4*x+3*sin(.045*x+y*.022)+sin(.7*x+.02*y))
+  if(t==='brick'||t==='stone'){
+   let h=t==='brick'?16:32, w=t==='brick'?48:86
+   let l=y/h|0,p=(x+(l%2)*w/2)%w
+   k=y%h<1.8||p<2?31:8*sin(l*48+Math.floor((x+l%2*w/2)/w)*42)+r*17
+  }else if(t==='wood'||t==='oak'||t==='walnut'){
+   let m=(t==='wood'?22:28)
+   k=x%m<1.5|| (t!=='wood'&&(y+(x/m|0)*91)%238<1.6)?-27:grain*5+sin((x/m|0)*182)*9+r*9
+  }else if(t==='metal') k=x%56<3?-27:x%56<5?21:r*4
+  else if(t==='shingle')k=y%24<3?-21:sin((x/44|0)+6*(y/24|0))*6+r*15
+  else if(t==='tile') k=x%80<2||y%80<2?-20:r*8
+  else if(t==='glass') k=13*sin(y/63+x/377)+7*cos(y/134)+r*4
+  else k=r*12+4*sin(x/35)*sin(y/39)
+  arr[y*512+x]=k
+ }
+ texture.set(t,arr);return arr
+}
+function geom(){
+ let faces=[],tag=null
+ function face(pts,col){
+  let norm=unit(cross(sub(pts[1],pts[0]),sub(pts[2],pts[0]))), [hex,mat]=col.split('|')
+  let n=rgb(hex),q=abs(norm[1])>.76?1:abs(norm[0])>.72?0:2
+  let uv=p=>[p[q===0?2:0],q===1?p[2]:p[1]]
+  if(mat==='metal'||mat==='shingle'){
+   const side=abs(norm[0])>abs(norm[2]);uv=p=>[p[side?2:0],p[side?0:2]]
+  }
+  faces.push({pts,uv:pts.map(uv),norm,r:n>>16,g:n>>8&255,b:n&255,mat,tex:tile(mat),tag})
+ }
+ function box(x,y,z,w,h,d,col){
+  if(w<=0||h<=0||d<=0)return
+  const X=x+w,Y=y+h,Z=z+d
+  let a=[x,y,z],b=[X,y,z],e=[X,y,Z],f=[x,y,Z],A=[x,Y,z],B=[X,Y,z],E=[X,Y,Z],F=[x,Y,Z]
+  ;[[a,f,e,b],[A,B,E,F],[a,b,B,A],[e,f,F,E],[f,a,A,F],[b,e,E,B]].forEach(ps=>face(ps,col))
+ }
+ function cyl(x,y,z,r,h,col,n=10){
+  let p=[],q=[]
+  for(let i=0;i<n;i++){let a=i*PI*2/n;p.push([x+r*cos(a),y,z+r*sin(a)]);q.push([x+r*cos(a),y+h,z+r*sin(a)])}
+  face(p,col);face(q,col);for(let i=0;i<n;i++){let j=(i+1)%n;face([p[i],p[j],q[j],q[i]],col)}
+ }
+ function ball(x,y,z,w,h,d,col){
+  const pt=(i,j)=>{let a=i*.25*PI+.37*j,b=j*PI/5-PI/2;return [x+w*cos(b)*cos(a),y+h*sin(b),z+d*cos(b)*sin(a)]}
+  for(let i=0;i<8;i++)for(let j=0;j<5;j++){let a=pt(i,j),b=pt(i+1,j),c=pt(i+1,j+1),e=pt(i,j+1);if(j)face([a,b,e],col);if(j!==4)face([b,c,e],col)}
+ }
+ return {box,face,cyl,ball,faces,mark:id=>tag=id}
+}
+const light=unit([-.67,1,.51]), SUN=860
+function shadeMap(faces){
+ const map=new Float32Array(SUN*SUN).fill(-20)
+ for(let f of faces){
+  let arr=f.pts.map(([x,y,z])=>[(x+.67*y+9)*31,(z-.51*y+10)*31,y])
+  for(let i=2;i<arr.length;i++)tri(arr[0],arr[i-1],arr[i],SUN,SUN,map)
+ }
+ return map
+}
+function tri(a,b,c,w,h,depth,buf,f,m,view){
+ let ux=b[0]-a[0],uy=b[1]-a[1],vx=c[0]-a[0],vy=c[1]-a[1],det=ux*vy-uy*vx
+ if(abs(det)<.01)return
+ let l=max(0,Math.ceil(min(a[0],b[0],c[0]))),r=min(w-1,max(a[0],b[0],c[0])|0)
+ let t=max(0,Math.ceil(min(a[1],b[1],c[1]))),bot=min(h-1,max(a[1],b[1],c[1])|0)
+ if(l>r||t>bot)return
+ let du=vy/det,dv=-uy/det,fu=-vx/det,fv=ux/det
+ let k=b[2]-a[2],q=c[2]-a[2]
+ for(let y=t;y<=bot;y++){
+  let u0=du*(l-a[0])+fu*(y-a[1]),v0=dv*(l-a[0])+fv*(y-a[1])
+  let lo=0,hi=r-l
+  for(let i=0;i<3;i++){
+   let g=i===0?u0:i===1?v0:1-u0-v0,j=i===0?du:i===1?dv:-du-dv
+   if(j>0)lo=max(lo,Math.ceil((-g-1e-6)/j))
+   else if(j<0)hi=min(hi,Math.floor((-g-1e-6)/j))
+   else if(g<-.000001){hi=-1;break}
+  }
+  for(let i=lo;i<=hi;i++){
+   let o=y*w+l+i,u=u0+du*i,v=v0+dv*i,dep=a[2]+u*k+v*q
+   if(dep<depth[o]-.000001)continue
+   depth[o]=dep
+   if(!buf)continue
+   let iz=view.walk?1/dep:1
+   let wx=(a[3]+u*(b[3]-a[3])+v*(c[3]-a[3]))*iz
+   let wy=(a[4]+u*(b[4]-a[4])+v*(c[4]-a[4]))*iz
+   let wz=(a[5]+u*(b[5]-a[5])+v*(c[5]-a[5]))*iz
+   let sx=((wx+.67*wy+9)*31+.5)|0,sy=((wz-.51*wy+10)*31+.5)|0,sh=sx+sy*SUN
+   let sm=0,frac=f.factor
+   if(m&&f.lit){
+    let cut=wy+.055
+    sm=((m[sh]>cut)+(m[sh-1]>cut)+(m[sh+1]>cut)+(m[sh+SUN]>cut)+(m[sh-SUN]>cut))*.2
+    frac-=sm*f.lit
+   }
+   let val=0
+   if(f.tex&&view.texture){
+    let U=(a[6]+u*(b[6]-a[6])+v*(c[6]-a[6]))*iz,V=(a[7]+u*(b[7]-a[7])+v*(c[7]-a[7]))*iz
+    val=f.tex[((U*146+2048|0)&511)+(((V*146+2048|0)&511)<<9)]
+   }
+   let ptr=o*4
+   buf[ptr]=(f.R+val)*frac;buf[ptr+1]=(f.G+val)*frac;buf[ptr+2]=(f.B+val)*frac+sm*4;buf[ptr+3]=255
+  }
+ }
+}
+function camera(v,w,h){
+ let {az,el,at,scale,walk}=v
+ let right=[cos(az),0,-sin(az)],back=[sin(az)*cos(el),sin(el),cos(az)*cos(el)],up=cross(back,right)
+ let sc=walk?min(w,h)*.88:scale
+ function screen([x,y,z,...rest]){
+  let p=sub([x,y,z],at)
+  return [dot(p,right),-dot(p,up),dot(p,back),x,y,z,...rest]
+ }
+ function px(p){
+  let a=walk?-1/p[2]:1
+  return [w*.5+p[0]*sc*a,h*.5+p[1]*sc*a,walk?a:p[2],p[3]*a,p[4]*a,p[5]*a,p[6]*a,p[7]*a]
+ }
+ return {pos:p=>px(screen(p)),screen,px}
+}
+function render(cv,scene,v,w,h){
+ w=Math.round(w);h=Math.round(h)
+ cv.width=w;cv.height=h
+ const ctx=cv.getContext('2d'),im=ctx.createImageData(w,h),buf=im.data,depth=new Float32Array(w*h).fill(-1e5),cam=camera(v,w,h)
+ let sketch=v.style==='sketch',white=v.style==='white'
+ v.texture=!sketch&&!white&&!v.quick
+ for(let f of scene.faces){
+  let p=f.pts.map((pt,i)=>cam.screen([...pt,...f.uv[i]]))
+  if(v.walk&&p.some(k=>k[2]>-.055)){
+   let clip=[]
+   for(let i=0;i<p.length;i++){
+    let a=p[i],b=p[(i+1)%p.length]
+    if(a[2]<=-.055)clip.push(a)
+    if((a[2]<=-.055)!=(b[2]<=-.055))clip.push(a.map((n,j)=>n+(b[j]-n)*(-.055-a[2])/(b[2]-a[2])))
+   }
+   if(clip.length<3)continue
+   p=clip
+  }
+  p=p.map(cam.px)
+  if(p.every(t=>t[0]<0)||p.every(t=>t[1]<0)||p.every(t=>t[0]>w)||p.every(t=>t[1]>h))continue
+  const n=f.norm,side=dot(n,sub(v.walk?v.at:v.eye,f.pts[0]))>=0?1:-1
+  let lam=max(0,dot(n,light)*side)
+  let base=v.plan?.93:v.walk?.77:.731
+  f.lit=v.plan?0:(v.walk?.173:.32)*lam
+  f.factor=base+.054*max(0,n[1]*side)+f.lit
+  if(v.plan&&!abs(n[1]))continue
+  if(sketch)f.factor=.84+Math.round(lam*3)*.077
+  f.R=white?237:f.r;f.G=white?235:f.g;f.B=white?226:f.b
+  if((white||sketch)&&f.mat==='glass'){f.R=129;f.G=156;f.B=168}
+  if(white&&f.mat==='cap'){f.R=f.G=f.B=80}
+  for(let i=2;i<p.length;i++)tri(p[0],p[i-1],p[i],w,h,depth,buf,f,scene.shadow,v)
+ }
+ if(!v.quick&&(sketch||white||v.plan)){
+  let gap=v.plan?.15:.27
+  for(let i=0;i<w*h-w-1;i++){
+   let p=4*i,d=depth[i]
+   if(d===-1e5)continue
+   if(abs(depth[i+1]-d)>gap||abs(depth[i+w]-d)>gap){
+    const a=sketch?.32:.58
+    buf[p]*=a;buf[p+1]*=a;buf[p+2]*=a
+   }
+  }
+ }
+ ctx.putImageData(im,0,0)
+ return cam
+}
+
+</script><script>
+// Site geometry in metres. The north road represents the visible edge of the street.
+function grounds(s, g) {
+  const B=(...a)=>g.box(...a), C=(...a)=>g.cyl(...a), E=(...a)=>g.ball(...a), F=(...a)=>g.face(...a);
+  const soil=-.24, count=Number(s.park)===2?2:1, start=-.75-2.7*count, entry=Number(s.split)+.75;
+  const metal='#435452', oak='#ae7851', pale='#d5d1c5', grass='#a6bc7e';
+  B(-6.6,-.53,-2.6,17.2,.21,14.2,'#99836b');
+  B(-6.6,-.32,-2.6,17.2,.08,14.2,grass);
+  B(-6.6,soil,-2.6,17.2,.031,1.1,'#818984');
+  for(const [lo,hi] of [[-6.6,start],[-.75,10.6]]){
+    B(lo,soil,-1.61,hi-lo,.096,.15,'#c3c4b8');
+    B(lo,-.206,-1.89,hi-lo,.008,.068,'#f3ead6');
+  }
+
+  // Concrete bays, wheel stops and separated pedestrian apron.
+  B(start,soil,-1.5,2.7*count,.041,6,'#b7bbb1');
+  for(let j=0;j<count;j++){
+    const x=-2.10-j*2.70;
+    for(let i=0;i<5;i++)B(x-1.338,-.20,-1.486+i*1.196,2.676,.016,1.177,i%2?'#d1d1c7':'#cecec6');
+    for(const d of [-.72,.72]){
+      B(x+d-.295,-.183,4.094,.59,.112,.14,'#797e78');
+      B(x+d-.18,-.068,4.11,.36,.009,.10,'#eed27a');
+    }
+    B(x-1.33,-.183,4.36,2.66,.009,.063,'#fff9e8');
+  }
+  for(let i=0;i<=count;i++) B(start+.03+i*(2.7*count-.122)/count,-.183,-.68,.062,.009,5.10,'#fff9e8');
+  const walk=(entry+1.37)/7;
+  for(let k=0;k<7;k++) B(-.75+walk*k,soil,-1.24,walk-.024,.091,.96,k%2?'#d8d6cb':'#e3dfd1');
+  B(entry-.69,-.15,-.98,1.38,.11,.98,'#c4c4b8');
+  B(entry-.70,-.055,-1.0,1.4,.029,1,'#ebe6da');
+  // Cars use faceted bodywork, individual windows, pillars, lights and tires.
+  function car(cx,paint,small) {
+    const k=small ? .925 : 1;
+    const P=(x,y,z)=>[cx+x*k,-.178+y*k,1.92+z*k];
+    const box=(x,y,z,w,h,d,t)=>B(...P(x,y,z),w*k,h*k,d*k,t);
+    const panel=(points,t)=>F(points.map(p=>P(...p)),t);
+    const glass='#425c65', trim='#303a3c', tire='#283131', silver='#c8d0ce';
+    box(-.88,.001,-2.045,1.76,.004,4.09,'#959e93');
+    box(-.8,.196,-2.01,1.6,.17,4.02,trim);
+    const rows=[[-2.08,.732,.87],[-1.846,.836,.965],[1.04,.85,.882],[1.91,.809,.79],[2.10,.705,.71]];
+    const ring=([z,w,y])=>[[-w+.061,.284,z],[-w,.551,z],[-w+.021,y-.078,z],[-w+.112,y,z],[w-.112,y,z],[w-.021,y-.078,z],[w,.551,z],[w-.061,.284,z]];
+    rows.forEach((r,i)=>{
+      const a=ring(r);
+      if(i===0 || i===4)panel(a,paint);
+      if(!i)return;
+      const b=ring(rows[i-1]);
+      for(let q=0;q<7;q++)panel([a[q],a[q+1],b[q+1],b[q]],paint);
+    });
+    const lowerL=[-.756,.931,-1.82], upperL=[-.61,1.423,-1.30];
+    const lowerR=[-.77,.862,1.11], upperR=[-.61,1.423,.34];
+    const mirror=([x,y,z])=>[-x,y,z];
+    panel([lowerL,upperL,mirror(upperL),mirror(lowerL)],glass);
+    panel([lowerR,upperR,mirror(upperR),mirror(lowerR)],glass);
+    box(-.634,1.423,-1.317,1.268,.059,1.683,paint);
+    if(!small)box(-.503,1.483,-.957,1.006,.011,1.045,'#475961');
+    for(const side of [-1,1]){
+      const X=point=>side<0?point:mirror(point);
+      panel([lowerL,upperL,upperR,lowerR].map(X),glass);
+      for(const [a,b,width,t] of [[-1.82,-1.3,.12,paint],[-.56,-.55,.1,trim],[1.03,.28,.077,paint]]){
+        const y=.932-(a+1.82)*.024;
+        panel([[-.779,y,a],[-.646,1.437,b],[-.646,1.437,b+width],[-.779,y,a+width]].map(X),t);
+      }
+      for(const z of [-1.06,.03])box(side*.839-.019,.72,z,.038,.041,.22,silver);
+      box(side*.855-.086,.888,.685,.172,.093,.157,paint);
+      box(side*.55-.121,.559,2.101,.242,.084,.012,'#faf5d8');
+      box(side*.52-.157,.58,-2.095,.314,.112,.016,'#be6050');
+      for(const z of [-1.32,1.37]){
+        const at=(a,r,offset)=>[side*offset,.331+Math.cos(a)*r,z+Math.sin(a)*r];
+        const angles=Array.from({length:12},(_,i)=>i*Math.PI/6);
+        for(const a of angles){
+          const b=a+Math.PI/6;
+          panel([at(a,.331,.685),at(b,.331,.685),at(b,.331,.899),at(a,.331,.899)],tire);
+        }
+        for(const [r,u,t] of [[.331,.9,tire],[.212,.903,silver],[.112,.906,'#637171']])panel(angles.map(a=>at(a,r,u)),t);
+      }
+    }
+    box(-.394,.358,2.102,.788,.176,.016,trim);
+    box(-.17,.382,2.119,.34,.105,.015,'#ebece3');
+    box(-.17,.382,-2.096,.34,.105,.015,'#ebece3');
+  }
+  car(-2.10,'#f2f0e7',false);
+  if(count===2)car(-4.8,'#72919b',true);
+  if(s.carport){
+    const width=2.7*count;
+    for(const x of [start+.018,-.863])for(const z of [-.415,4.25]){
+      B(x-.026,-.177,z-.025,.146,.165,.146,'#a3a59f');
+      B(x,-.016,z,.094,s.cut ? .23 : 2.33,.094,metal);
+    }
+    if(!s.cut){
+      for(const z of [-.42,4.25])B(start,2.2,z,width,.135,.115,metal);
+      B(start-.132,2.32,-.733,width+.264,.115,5.284,'#4d5c59');
+      const n=7*count;
+      for(let i=0;i<=n;i++)B(start-.121+i*(width+.219)/n,2.435,-.733,.026,.033,5.284,'#71807b');
+    }
+  }
+
+  // South living room opens onto either a timber terrace or a single landing.
+  if(s.deck){
+    B(3,-.233,8,5,.155,1.6,'#815c41');
+    for(let i=0;i<10;i++) B(3,-.08,8+i*.16,5,.05,.149,['#c69567','#c99b70','#c69769'][i%3]);
+    B(3.35,soil,9.60,1.94,.114,.32,oak);
+    B(3.32,-.135,9.59,2,.03,.34,'#ca996d');
+    C(6.62,-.03,8.82,.229,.034,metal,12);
+    C(6.62,.004,8.82,.046,.634,metal,10);
+    C(6.62,.638,8.82,.404,.048,'#e0bd8d',20);
+    for(const x of [5.86,7.38]){
+      for(const i of [-.158,.158])for(const j of [-.157,.157]) B(x+i-.022,-.03,8.82+j-.022,.044,.415,.044,metal);
+      B(x-.213,.385,8.6,.426,.052,.44,oak);
+      B(x+(x<6?-.203:.156),.43,8.60,.05,.322,.44,oak);
+    }
+  }else{
+    B(3.25,soil,8,2.4,.189,.799,'#c2bcad');
+    B(3.218,-.058,8,2.464,.029,.815,'#e2ded1');
+  }
+  // Perimeter planting. Short groundcover keeps the garden windows in view.
+  const sprig=(x,z,r,c,y=soil)=>E(x,y+r*.47,z,r,r*.73,r*.91,c);
+  function tree(x,z,h,r,shade,light) {
+    const a=s.cut ? .72 : 1;
+    C(x,soil,z,.082,h*.78*a,'#866244',9);
+    const crowns=[[0,0,.75,.77],[-.4,.1,.72,.555],[.32,.18,.68,.59],[.12,-.32,.83,.59],[-.186,.04,.93,.53]];
+    crowns.forEach(([dx,dz,dy,k],i)=>E(x+dx*r,soil+dy*h*a,z+dz*r,k*r,k*r*.96*a,k*r*.92,i<2?shade:light));
+  }
+  tree(-5.65,5.84,3.67,1.16,'#527b54','#719b63');
+  tree(9.967,1.35,3.42,.99,'#54785a','#85a868');
+  tree(.47,9.66,2.08,.828,'#79934c','#a1b65f');
+  if(count===1)tree(-5.2,1.12,2.8,.997,'#6b9255','#91ac62');
+  for(let i=0;i<7;i++){
+    const z=2.61+i*1.24;
+    sprig(10.10,z,.46+i%3*.048,['#6e8e52','#779c60','#587e54'][i%3]);
+  }
+  for(const [x,z,r,t] of [[-.652,8.38,.379,'#849956'],[.061,8.452,.31,'#678953'],[8.57,8.66,.441,'#608659'],[9.245,8.946,.35,'#799857'],[-5.789,10.46,.52,'#739960'],[-6.137,9.704,.416,'#688c52'],[7.99,-.637,.384,'#80a362'],[8.645,-.697,.444,'#628057']])sprig(x,z,r,t);
+  for(const [x,z,w] of [[-.35,8.957,.28],[8.839,9.246,.35],[9.338,9.421,.239],[-5.135,10.339,.392]]) E(x,soil+.024,z,w,w*.59,w*.77,'#979b8c');
+  for(let i=0;i<3;i++)B(3.515,soil,10.133+i*.494,1.61,.039,.37,pale);
+  if(s.garden==='veg'){
+    B(-5.299,soil,5.336,4.742,.027,4.387,'#c8b897');
+    for(let b=0;b<3;b++){
+      const x=-5.061+1.539*b;
+      B(x,-.211,5.61,1.176,.236,3.836,oak);
+      B(x+.056,.025,5.666,1.064,.007,3.724,'#856347');
+      for(let i=0;i<4;i++)for(let j=0;j<2;j++){
+        const u=x+.32+j*.545, z=6.119+.922*i;
+        sprig(u,z,.287,['#8ba751','#547d43','#6c9855'][b],.028);
+        if(b===1 && j===i%2) E(u-.073,.37,z+.034,.098,.092,.096,'#d77a49');
+      }
+    }
+  }else if(s.garden==='stone'){
+    B(-5.815,soil,5.702,5.286,.026,4.924,'#d7d2bc');
+    for(const [x,z,w,h,d,t] of [[-4.648,7.249,.846,.898,.642,'#81877a'],[-3.96,7.853,.49,.393,.58,'#a1a18e'],[-2.25,9.556,.568,.273,.494,'#8a8d80'],[-2.72,9.878,.403,.142,.279,'#a5a691']]) E(x,-.146,z,w,h,d,t);
+    for(let k=0;k<2;k++)for(let j=0;j<24;j++){
+      const arc=(i,r)=>[-4.48+Math.cos(i*Math.PI/12)*r,-.207,7.416+Math.sin(i*Math.PI/12)*r];
+      const r=1.12+k*.172;
+      F([arc(j,r),arc(j,r+.044),arc(j+1,r+.044),arc(j+1,r)],'#b6b5a4');
+    }
+    sprig(-4.931,7.857,.397,'#697e4a');
+    sprig(-1.518,9.473,.362,'#829751');
+  }else{
+    // A simple shaded bench facing the lawn.
+    for(const x of [-5.263,-3.917]) B(x,soil,6.561,.12,.369,.454,metal);
+    for(let i=0;i<3;i++)B(-5.498,.129,6.563+i*.161,1.963,.052,.148,'#b78658');
+    for(const x of [-5.263,-3.917])B(x,.141,6.55,.077,.47,.066,metal);
+    for(let i=0;i<2;i++)B(-5.498,.309+i*.174,6.519,1.963,.154,.062,oak);
+  }
+}
+
+</script><script>
+// Room coordinates in metres. For mirrored rooms v runs from the window inward.
+function furnish(type, w, d, g) {
+  const oak='#c59664', ash='#e9c492', trim='#966646', ink='#354342',
+        linen='#faf6e9', moss='#547866', milk='#f7f6f0', stone='#cbc7bb',
+        steel='#9eaba9', clay='#b76948';
+  const mirror=(type==='study' || type==='kitchen') && g.south;
+  function group(name,x,z,W,D,make) {
+    const rootZ=mirror ? d-z-D : z;
+    function box(u,y,v,a,b,c,color) {
+      g.box(x+u,y,rootZ+(mirror ? D-v-c : v),a,b,c,color);
+    }
+    function cyl(u,y,v,r,h,color,n=12) {
+      g.cyl(x+u,y,rootZ+(mirror ? D-v : v),r,h,color,n);
+    }
+    const draw=()=>make(box,cyl);
+    if(name && g.item) g.item(name,x,rootZ,W,D,draw);
+    else draw();
+  }
+  function plant(x,z,r) {
+    group('화분',x-r,z-r,r*2,r*2,(b,c)=>{
+      c(r,.005,r,r*.53,r*1.05,'#d59a70');
+      c(r,r*.98,r,r*.58,r*.1,'#edbd99');
+      c(r,r*1.07,r,r*.49,r*.035,'#685441');
+      c(r,r*1.1,r,r*.07,r*1.53,'#6d7b44',6);
+      for(let i=0;i<5;i++){
+        const t=2.51*i;
+        c(r+Math.cos(t)*r*.4,r*(1.39+.26*i),r+Math.sin(t)*r*.4,
+          r*(.57-.04*i),r*.84,['#597755','#658356','#426c52','#7e995c','#819e62'][i],7);
+      }
+    });
+  }
+  function legs(b,x,z,W,D,H,t=.045,color=ink) {
+    for(const i of [x,x+W-t]) for(const j of [z,z+D-t]) b(i,0,j,t,H,t,color);
+  }
+  if(type==='study'){
+    const L=Math.min(w-1.04,1.82);
+    group('작업대와 의자',(w-L)/2,.14,L,1.48,(b,c)=>{
+      b(.03,0,.08,.43,.696,.54,oak);
+      for(let i=0;i<3;i++){
+        b(.046,.05+i*.211,.62,.398,.20,.021,ash);
+        b(.18,.19+i*.211,.641,.12,.018,.017,trim);
+      }
+      b(L-.1,0,.07,.042,.70,.55,ink);
+      b(0,.696,0,L,.064,.68,ash);
+      // Open sketchbook, tracing squares and a pencil.
+      b(.19,.761,.19,.53,.014,.37,linen);
+      b(.445,.776,.19,.007,.004,.37,stone);
+      b(.235,.776,.28,.16,.003,.11,'#abc1b2');
+      b(.48,.776,.32,.18,.003,.12,'#c9ae8b');
+      b(.75,.762,.30,.012,.011,.19,clay);
+      b(.88,.76,.19,.45,.019,.30,steel);
+      b(.89,.779,.19,.43,.28,.025,ink);
+      b(.91,.799,.217,.39,.24,.006,'#8ca9ab');
+      b(.92,.780,.265,.37,.007,.12,'#516362');
+      c(L-.22,.76,.145,.092,.024,ink);
+      c(L-.22,.78,.145,.014,.43,ink,8);
+      b(L-.40,1.192,.13,.196,.02,.03,ink);
+      c(L-.39,1.11,.145,.087,.105,'#cd8b47');
+      const cx=L*.5-.235;
+      legs(b,cx+.03,.94,.41,.424,.43,.038,trim);
+      b(cx,.425,.91,.47,.07,.49,oak);
+      b(cx+.015,.493,.925,.44,.05,.426,'#b06749');
+      b(cx,.49,1.349,.47,.35,.055,oak);
+    });
+    group('책장',.10,d-1.45,.33,1.21,(b)=>{
+      b(0,0,0,.032,1.06,1.21,oak);
+      for(const z of [0,1.17]) b(.032,0,z,.298,1.06,.04,oak);
+      for(let i=0;i<4;i++) b(.032,.34*i,.037,.298,.04,1.134,ash);
+      for(let i=0;i<9;i++) b(.06,.04+.34*(i%3),.096+((i%3)*.31+Math.floor(i/3)*.079)%1,
+        .232,.22+(i%4)*.024,.065,[clay,ink,stone,moss,linen][i%5]);
+      b(.045,1.06,.42,.23,.044,.32,clay);
+      b(.04,1.104,.39,.24,.032,.32,linen);
+    });
+    plant(w-.30,.42,.21);
+  } else if(type==='kitchen'){
+    const run=d-.30;
+    group('주방 가구',.085,.15,.56,run,(b,c)=>{
+      const top=run-.57;
+      b(0,0,0,.486,.10,top,ink);
+      b(0,.10,0,.513,.738,top,oak);
+      for(let i=0;i<4;i++) b(.512,.107,i*top/4,.026,.72,top/4-.012,ash);
+      b(0,.839,0,.56,.055,top,'#efe9dc');
+      b(0,.894,0,.036,.102,top,stone);
+      b(.075,.894,.16,.427,.010,.525,ink);
+      for(const u of [.186,.383]) for(const v of [.29,.552]) c(u,.905,v,.085,.004,'#647273');
+      const z=top-.736;
+      b(.086,.894,z,.408,.013,.51,steel);
+      b(.115,.907,z+.03,.35,.009,.45,'#738788');
+      c(.32,.916,z+.26,.039,.004,steel);
+      b(.063,.89,z+.24,.025,.279,.025,steel);
+      b(.063,1.15,z+.24,.168,.025,.025,steel);
+      b(.21,1.11,z+.24,.022,.048,.025,steel);
+      b(.15,.894,.79,.292,.028,.36,oak);
+      c(.295,.923,.962,.108,.061,moss);
+      b(.01,.01,top+.012,.532,1.806,.554,'#c9d1cc');
+      b(.542,.628,top+.012,.014,.018,.554,ink);
+      b(.542,.69,top+.07,.018,.496,.025,steel);
+    });
+    const center=.655+(w-.655)*.57;
+    group('식탁과 의자',center-.615,.24+(d-3)*.16,1.23,1.75,(b,c)=>{
+      legs(b,.068,.555,1.094,.634,.69,.056,trim);
+      b(0,.688,.48,1.23,.064,.79,ash);
+      for(const i of [.31,.92]) for(const j of [0,1]){
+        const z=j ? 1.268 : .018;
+        legs(b,i-.175,z+.037,.35,.389,.429,.033,trim);
+        b(i-.213,.421,z,.426,.06,.46,oak);
+        b(i-.209,.481,z+(j ? .399 : .006),.418,.351,.055,trim);
+        b(i-.204,.479,z+.062,.408,.046,.33,moss);
+        c(i,.752,j ? 1.075 : .678,.121,.015,milk,16);
+        c(i,.767,j ? 1.075 : .678,.089,.004,'#ece7d5',16);
+      }
+      c(.615,.752,.88,.083,.165,clay);
+      c(.615,.91,.88,.036,.055,clay);
+      c(.615,.96,.88,.08,.095,'#758c52',7);
+    });
+  } else if(type==='bed'){
+    const x=w-1.77;
+    group('침대',x,.13,1.57,2.105,(b)=>{
+      b(.084,.01,.11,1.401,.24,1.896,trim);
+      b(0,.205,0,1.57,.142,2.105,oak);
+      b(0,.16,0,1.57,.63,.076,ash);
+      b(.032,.343,.078,1.506,.21,1.98,linen);
+      b(.11,.55,.147,.63,.119,.396,milk);
+      b(.831,.55,.147,.63,.119,.396,milk);
+      b(.013,.541,.639,1.544,.105,1.448,'#b4c6b9');
+      b(.011,.643,.62,1.548,.041,.209,'#dbe3d8');
+      b(.008,.644,1.597,1.554,.038,.323,'#718f82');
+      b(.004,.38,1.597,.015,.27,.323,'#718f82');
+      b(1.55,.38,1.597,.015,.27,.323,'#718f82');
+    });
+    group('협탁',x-.524,.19,.45,.424,(b,c)=>{
+      b(.04,.01,.04,.37,.418,.338,trim);
+      b(0,.404,0,.45,.071,.424,ash);
+      b(.041,.251,.376,.368,.15,.024,oak);
+      c(.231,.475,.184,.092,.033,stone);
+      c(.231,.498,.184,.026,.202,trim);
+      c(.231,.67,.184,.131,.165,'#ffedc0');
+    });
+    group('옷장',.095,.90,.494,1.103,(b)=>{
+      b(0,0,0,.464,2.05,1.103,ash);
+      for(const z of [.008,.558]) b(.46,.052,z,.022,1.988,.536,'#e4d6bc');
+      for(const z of [.499,.596]) b(.48,.85,z,.014,.311,.014,ink);
+    });
+  } else if(type==='bath'){
+    const W=w-.208;
+    group(null,.104,.085,W,.84,(b,c)=>{
+      b(0,0,0,W,.071,.84,'#dce5e2');
+      b(0,.071,.805,W,.039,.035,milk);
+      c(.31,.071,.44,.06,.008,ink);
+      b(.05,.68,.369,.03,1.286,.027,steel);
+      b(.05,1.953,.369,.275,.03,.027,steel);
+      c(.319,1.922,.39,.115,.035,steel);
+      b(.016,.884,.28,.09,.05,.20,steel);
+    });
+    group('양변기',w-.75,1.076,.645,.449,(b,c)=>{
+      b(.463,0,.018,.182,.766,.412,milk);
+      b(.47,.765,.015,.174,.034,.418,linen);
+      c(.565,.80,.231,.033,.009,steel);
+      b(.132,0,.069,.349,.326,.312,milk);
+      b(.207,.303,.035,.266,.144,.381,milk);
+      c(.213,.303,.225,.19,.145,milk,16);
+      c(.213,.448,.225,.144,.019,'#bdd0cd',16);
+    });
+    group('세면대',w-.54,1.69,.445,.656,(b,c)=>{
+      b(.05,.218,.014,.387,.53,.628,oak);
+      b(0,.74,0,.445,.105,.656,milk);
+      b(.044,.845,.065,.291,.012,.526,'#c1d1d1');
+      c(.23,.857,.325,.031,.006,steel);
+      b(.381,.845,.319,.026,.128,.026,steel);
+      b(.253,.954,.319,.15,.025,.026,steel);
+      b(.402,1.064,.018,.04,.805,.62,ink);
+      b(.397,1.086,.041,.007,.757,.574,'#b8d2d1');
+    });
+  } else if(type==='entry'){
+    group(null,(w-.803)/2,.40,.803,.518,b=>{
+      b(0,.004,0,.803,.018,.518,'#a59274');
+      b(.032,.022,.028,.739,.006,.462,'#c8b291');
+    });
+    group('현관 수납장',w-.445,1.068,.351,1.333,(b,c)=>{
+      b(.044,0,.04,.30,.109,1.248,ink);
+      b(.019,.106,0,.332,.741,1.333,oak);
+      for(let i=0;i<3;i++) b(.006,.112,.007+.443*i,.015,.72,.429,ash);
+      b(0,.845,0,.351,.036,1.333,'#e6dac7');
+      c(.174,.881,.92,.129,.043,clay);
+      b(.309,1.07,.16,.026,.832,.766,trim);
+      b(.304,1.096,.183,.006,.782,.723,'#b4c5bc');
+    });
+  } else if(type==='living'){
+    const x=w-3.21;
+    group(null,x-.108,.947,2.836,d-1.214,(b)=>{
+      b(0,.006,0,2.836,.016,d-1.214,'#c5ad8c');
+      b(.051,.022,.047,2.734,.008,d-1.308,'#ded0b5');
+      for(let i=0;i<3;i++) b(.081,.03,d-1.429-i*.044,2.674,.005,.016,'#af9978');
+    });
+    group('소파',x,.694,2.573,.882,(b)=>{
+      b(.118,0,.071,2.338,.155,.749,trim);
+      b(.021,.149,.031,2.53,.233,.833,moss);
+      b(0,.303,0,2.573,.492,.158,moss);
+      for(let i=0;i<3;i++){
+        b(.16+i*.756,.354,.191,.737,.135,.691,'#8ba99a');
+        b(.16+i*.756,.482,.135,.737,.349,.146,'#79988a');
+      }
+      for(const a of [0,2.424]) b(a,.282,.148,.149,.374,.703,moss);
+      b(.212,.485,.286,.394,.31,.135,'#deb274');
+      b(1.96,.488,.281,.387,.311,.138,linen);
+    });
+    group('거실 탁자',x+.61,2.01,1.273,.545,(b,c)=>{
+      legs(b,.072,.061,1.12,.422,.342,.041,ink);
+      b(0,.338,0,1.273,.057,.545,ash);
+      b(.134,.395,.095,.307,.03,.212,clay);
+      b(.104,.425,.113,.328,.028,.209,linen);
+      c(.971,.395,.265,.112,.046,stone);
+      c(.971,.441,.265,.093,.008,'#b07953');
+    });
+    group('낮은 장식장',w-.438,d-1.604,.352,1.31,(b,c)=>{
+      b(.06,.005,.05,.28,.121,1.184,ink);
+      b(.015,.12,0,.337,.387,1.31,oak);
+      for(let i=0;i<3;i++) b(0,.135,i*.433+.015,.016,.35,.412,ash);
+      b(.045,.507,.207,.24,.051,.326,ink);
+      b(.051,.558,.182,.235,.026,.295,milk);
+      c(.163,.507,1.016,.098,.217,'#e8dfca');
+      c(.163,.724,1.016,.057,.103,'#e8dfca');
+    });
+    plant(w-.36,.995,.243);
+  }
+}
+
+</script><script>
+const mats={
+ wall:[['아이보리 미장','#f7f2e6|stucco'],['적벽돌','#b7664b|brick'],['삼나무','#ca915f|wood'],['회색 벽돌','#9d9186|brick'],['현무암','#655f59|stone'],['노출콘크리트','#b8b7ad|stucco'],['차콜 사이딩','#475556|wood'],['밝은 석재','#deceb1|stone']],
+ roofMat:[['흑연색 징크','#3e515a|metal'],['적갈색 기와','#a85339|shingle'],['회색 슁글','#686b72|shingle'],['은회색 강판','#a7aea9|metal'],['녹청색 강판','#3f7774|metal'],['밤색 강판','#795644|metal']],
+ floor:[['화이트 오크','#e5c799|oak'],['월넛','#946144|walnut'],['애시','#f4dfba|oak'],['회색 타일','#c1c2b9|tile'],['베이지 타일','#e4d9ca|tile'],['콘크리트','#a5a7a3|stucco']],
+ trim:[['흑색','#263638'],['목재','#ac7042|wood'],['백색','#f8f6e9'],['올리브','#597364']],
+ inside:[['백색 미장','#f8f5ee'],['자작나무','#e2c396|wood'],['연녹색','#c2d5bc'],['회벽','#b3b5b1|stucco']]
+}
+const preset=[
+ ['숲속의 하얀 집',0,0,0,0,0,0,1,true,true],
+ ['붉은 벽돌집',1,1,2,2,0,0,0,false,true],
+ ['평지붕 스튜디오',2,5,3,3,1,3,2,true,false],
+ ['박공지붕 오두막',3,2,5,1,0,1,1,false,true],
+ ['돌담 옆 단층집',4,7,4,4,1,0,1,true,false]
+]
+const initial={roof:0,wall:0,roofMat:0,floor:0,trim:0,inside:0,win:1,awning:true,chimney:true,pitch:1.7,eave:.42,accent:true,split:3,back:3.5,swap:false,park:1,carport:false,deck:true,garden:'lawn',moves:{},note:''}
+const roomsKR={study:'작업실',kitchen:'주방·식당',bed:'침실',entry:'현관',bath:'욕실',living:'거실'}
+function layout(s){
+ let a=s.split,b=s.back
+ return [[s.swap?'kitchen':'study',0,0,a,b],['entry',a,0,1.5,b],['bath',a+1.5,0,1.5,b],['bed',a+3,0,6-a,b],[s.swap?'study':'kitchen',0,b+1,a,7-b],['living',a,b+1,9-a,7-b]]
+}
+function build(s,mode){
+ const model=geom(),{box:B,face:F,cyl:C,ball:L}=model
+ const cut=mode==='in'||mode==='plan',walk=mode==='walk',plan=mode==='plan'
+ let mat=k=>mats[k][s[k]][1],w=mat('wall'),trim=mat('trim'),roof=mat('roofMat'),lin=mat('inside'),wood='#bc8050|wood',glass='#6c9098|glass',cap='#334945|cap'
+ const a=s.split,b=s.back,entry=a+.75, ht=plan?.82:cut?1.04:2.95
+ const items=[],walls=[],doors=[]
+ grounds({...s,cut},model)
+ B(-.06,-.32,-.06,9.12,.29,8.12,'#888b80|stone')
+ B(0,-.04,0,9,.04,8,mat('floor'))
+ function wall(x,z,len,hor,options=[],out=false,ac=false){
+  const thick=out?.16:.105,shade=out?w:lin
+  const make=(at,y,l,h,t,c,off=0)=>{
+   if(l<=0||h<=0)return
+   B(x+(hor?at:-t/2+off),y,z+(hor?-t/2+off:at),hor?l:t,h,hor?t:l,c)
+  }
+  function jamb(st,en,y=0,top=ht){
+   let d=en-st
+   if(d<=.001)return
+   make(st,y,d,top-y,thick,shade)
+   if(y==0)walls.push(hor?[x+st,z-thick/2,x+en,z+thick/2]:[x-thick/2,z+st,x+thick/2,z+en])
+   if(out){
+    make(st,y,d,top-y,.011,lin,(z===8||(!hor&&x===9)?-1:1)*.082)
+    if(ac)make(st,y,d,top-y,.024,wood,.087)
+   }
+   if(cut&&top===ht)make(st,ht,d,.025,thick+.006,plan?cap:'#f8f6ee')
+  }
+  let last=0
+  for(let [center,width,type] of options){
+   let st=center-width/2,en=center+width/2
+   jamb(last,st)
+   let door=type==='door'||type==='entry'||type==='patio'
+   let low=door?0:type==='bath'?1.56:type==='kitchen'?.95:s.win===2?.2:.78
+   let high=door?2.32:2.37
+   if(door)doors.push(hor?[x+st,z,x+en,z]:[x,z+st,x,z+en])
+   if(low)jamb(st,en,0,min(low,ht))
+   if(!cut)jamb(st,en,high,ht)
+   if(type==='entry'&&!cut&&!walk){
+    make(st,0,width,high,.11,wood)
+    make(en-.21,.76,.036,.52,.06,trim,-.09)
+    make(st+.15,.22,.14,1.86,.124,glass)
+   }else if(type!=='door'&&type!=='entry'){
+    let height=cut?min(low+.09,ht):high
+    if(!walk)make(st,low,width,high>ht?max(height-low,.07):high-low,.044,glass)
+    if(walk&&!door)walls.push(hor?[x+st,z-.04,x+en,z+.04]:[x-.04,z+st,x+.04,z+en])
+    make(st,low,width,.055,.19,trim)
+    make(st,height,width,.055,.19,trim)
+    let num=width>2.44?3:width>1.44?2:1
+    for(let j=0;j<=num;j++){
+     if(type==='patio'&&walk&&j>0&&j<num)continue
+     make(st+(width-.052)*j/num,low,.052,max(.05,height-low),.16,trim)
+    }
+    if(!cut&&!walk){
+     let pos=hor&&z===8||!hor&&x===9?.097:-.097
+     make(st+.077,low+.11,.023,high-low-.25,.009,'#e1ece8',pos)
+     make(st-.05,low-.045,width+.1,.055,.29,trim)
+    }
+   }else if(!cut){
+    make(st,0,.045,high,.155,trim);make(en-.045,0,.045,high,.155,trim);make(st,high-.03,width,.06,.155,trim)
+   }
+   last=en
+  }
+  jamb(last,len)
+ }
+ let k=[.49,.71,.86][s.win]
+ wall(0,0,9,true,[[a/2,a*k,s.swap?'kitchen':'study'],[entry,1.06,'entry'],[a+2.25,.76,'bath'],[a+3+(6-a)/2,(6-a)*k,'bed']],true)
+ wall(0,0,8,false,[[b*.48,1.22,'kitchen'],[b+1+(7-b)*.46,1.26,'kitchen']],true)
+ wall(9,0,8,false,[[b*.46,1.32,'bed'],[b+1+(7-b)*.43,2.7*k,'living']],true)
+ wall(0,8,a,true,[[a/2,a*k,s.swap?'study':'kitchen']],true,s.accent)
+ wall(a,8,9-a,true,[[1.24,1.94,'patio'],[(9-a+2.36)/2,(6.64-a)*k,'living']],true)
+ for(let x of [a,a+1.5,a+3])wall(x,0,b,false)
+ wall(a+1.5,b,1.5,true,[[.75,.82,'door']])
+ wall(a+3,b,6-a,true,[[.67,.9,'door']])
+ if(!s.swap)wall(0,b,a,true,[[a-.92,.91,'door']])
+ else{wall(0,b+1,a,true,[[a-.92,.91,'door']]);wall(a,b+1,7-b,false)}
+ if(!cut){
+  let e=s.eave,H=2.96,r=s.pitch,front=s.roof===0,flat=s.roof===2,mono=s.roof===3,hip=s.roof===4
+  let width=front?9:8,length=front?8:9
+  let p=(u,y,v)=>front?[u,y,v]:[v,y,u]
+  function plane(points){
+   let top=points.map(([x,y,z])=>[x,y+.135,z])
+   F(points,'#947b60|wood');F(top,roof)
+   for(let j=0;j<points.length;j++){let n=(j+1)%points.length;F([points[j],points[n],top[n],top[j]],roof.split('|')[0])}
+  }
+  if(flat){
+   B(-e,H,-e,9+e*2,.21,8+e*2,roof)
+   B(-e,H+.2,-e,9+2*e,.063,8+2*e,trim)
+   B(.2,H+.26,.2,8.6,.06,7.6,roof)
+  }else if(hip){
+   let v=[[-e,H,-e],[9+e,H,-e],[9+e,H,8+e],[-e,H,8+e]],m=[3,H+r,4],n=[6,H+r,4]
+   plane([v[0],v[1],n,m]);plane([v[1],v[2],n]);plane([v[2],v[3],m,n]);plane([v[3],v[0],m])
+   B(-.09,2.9,-.09,9.18,.24,8.18,w)
+  }else{
+   let top=u=>H+(mono?r*u/width:r*(1-abs(u*2/width-1)))
+   let span=mono?[[-e,width+e]]:[[-e,width/2],[width/2,width+e]]
+   for(let [u,v] of span)plane([p(u,top(u),-e),p(v,top(v),-e),p(v,top(v),length+e),p(u,top(u),length+e)])
+   for(let z of [-.08,length+.08]){
+    let cladding=front&&s.accent?wood:w
+    F([p(0,H-.019,z),p(width,H-.019,z),p(mono?width:width/2,H+r,z)],cladding)
+   }
+   if(mono)B(-.08,2.93,7.92,9.16,r+.036,.16,w)
+   if(front&&s.accent){
+    B(-.09,2.84,8.066,9.18,.13,.095,trim)
+    for(let i=-3;i<=3;i++)B(4.45+i*.145,3.08,8.088,.075,(r-.22)*.42,.04,trim)
+   }
+  }
+  if(s.chimney){
+   let y=H+(flat?.16:r*.8)
+   B(6.86,H,2.63,.59,y-H+.81,.61,'#7a695f|brick')
+   B(6.79,y+.8,2.56,.73,.12,.75,trim)
+   C(7.15,y+.92,2.94,.155,.21,trim)
+  }
+  B(a-.17,2.42,-1.13,1.84,.115,1.15,trim)
+  if(s.awning){
+   let start=a+.02
+   for(let x of [start+.06,8.13])B(x,0,9.26,.106,2.49,.106,wood)
+   B(start,2.49,9.24,8.34-start,.13,.15,wood)
+   for(let x=start;x<8.42;x+=.33)B(x,2.62,8.08,.083,.11,1.48,wood)
+  }
+  if(walk)B(.065,2.74,.06,8.87,.075,7.88,'#fcfaf4')
+ }
+ for(let [type,x,z,rw,rd] of layout(s)){
+  let tx=x+.1,tz=z+.1,dx=0,dz=0
+  const local={
+   south:z>0,
+   box:(u,y,v,w,h,d,co)=>B(tx+dx+u,y,tz+dz+v,w,h,d,co),
+   cyl:(u,y,v,r,h,co,n)=>C(tx+dx+u,y,tz+dz+v,r,h,co,n),
+   item:(label,u,v,sw,sd,fn)=>{
+    let id=type+'_'+label,move=s.moves[id]||[0,0]
+    let bounds=[-u,rw-.2-sw-u,-v,rd-.2-sd-v]
+    dx=clamp(move[0],bounds[0],bounds[1]);dz=clamp(move[1],bounds[2],bounds[3])
+    items.push({id,label,type,x:tx+dx+u,z:tz+dz+v,w:sw,d:sd,bounds,dx,dz,hide:!!move[2]})
+    if(!move[2])fn()
+    dx=dz=0
+   }
+  }
+  furnish(type,rw-.2,rd-.2,local)
+ }
+ return {...model,shadow:plan?null:shadeMap(model.faces),items,walls,doors}
+}
+
+</script><script>
+const $=id=>document.getElementById(id),cv=$('view'),dlg=$('dialog')
+const paths={
+ pen:'M4 20l5-1L21 7l-4-4L5 15zM14 6l4 4',undo:'M9 5L3 11l6 6M4 11h10q7 0 7 8',redo:'M15 5l6 6-6 6M20 11H10q-7 0-7 8',
+ help:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4 2.83q-1 .5-1 2M12 17h.01',
+ compare:'M3 4h7v16H3zM14 4h7v16h-7z',save:'M4 3h13l4 4v14H3V3h1M7 3v6h9V3M7 21v-8h10v8',
+ plus:'M4 12h16M12 4v16',minus:'M4 12h16',fit:'M3 9V4h5M16 4h5v5M21 15v5h-5M8 20H3v-5M7 12l5-4 5 4v5H7z',
+ expand:'M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6',
+ out:'M2 11L12 3l10 8M5 9v12h14V9M10 21v-8h4v8',in:'M3 8l9-5 9 5v9l-9 5-9-5zM3 8l9 5 9-5M12 13v9',
+ plan:'M3 3h18v18H3zM3 13h8M15 13h6M12 3v6M8 13v8',walk:'M16 4a1.8 1.8 0 1 1-3.6 0A1.8 1.8 0 1 1 16 4M6 12l2-4 5-1-2 8 4 2 1 5M12 9l4 4h4M10 15l-1 3-5 4',
+ mat:'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',sofa:'M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3M6 14h12v-2a2 2 0 0 1 4 0v6H2v-6a2 2 0 0 1 4 0zM5 18v2M19 18v2',
+ yard:'M12 2L5 11h3l-5 6h18l-5-6h3zM12 17v5',close:'M5 5l14 14M5 19L19 5',copy:'M8 8h13v13H8zM16 5V3H3v13h2',pointer:'M4 3l6 18 3-8 8-3z'
+}
+const ic=(n,size=19)=>'<svg aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[n]+'"/></svg>'
+document.querySelectorAll('[data-i]').forEach(b=>{b.insertAdjacentHTML('afterbegin',ic(b.dataset.i));if(b.title)b.setAttribute('aria-label',b.title)})
+const btn=(a,t,cls='',i='',title='')=>'<button data-a="'+a+'" class="'+cls+'" title="'+(title||t)+'">'+(i?ic(i):'')+t+'</button>'
+const clone=x=>JSON.parse(JSON.stringify(x))
+const modes={out:'외관',in:'내부',plan:'평면',walk:'걷기'},styles={real:'재료감',sketch:'일러스트',white:'백색 모형'},tabs={out:'외관',mat:'재료',sofa:'실내',yard:'마당'}
+const roofs=['정면 박공','측면 박공','평지붕','외쪽지붕','모임지붕']
+const init=()=>({A:clone(initial),B:{...clone(initial),swap:true,wall:1,roof:1,accent:false,park:2},title:'나무 곁의 집',sel:'A'})
+let doc=init(),tab='out',mode='out',style='real',sel='',scene,angle=-.60,pitch=.48,zoom=1,pan=[0,0],eye,prev=[],next=[],timer,frame,hiq,cam,drag,rangeStart,route=false,ratio=1
+const current=()=>doc[doc.sel],other=()=>doc.sel==='A'?'B':'A'
+const key='madang-house-v1'
+function safe(data){
+ if(!data||!data.A||!data.B||!['A','B'].includes(data.sel)||typeof data.title!=='string')throw Error()
+ let fresh=init()
+ fresh.title=data.title.slice(0,24);fresh.sel=data.sel
+ for(let k of ['A','B']){
+  let dst=fresh[k],src=data[k]
+  for(let field of Object.keys(initial)){
+   if(typeof src[field]!==typeof initial[field])throw Error()
+   if(typeof initial[field]==='boolean')dst[field]=src[field]
+   else if(field==='note')dst.note=src.note.slice(0,400)
+   else if(field==='garden'){if(['lawn','veg','stone'].includes(src.garden))dst.garden=src.garden}
+   else if(field==='moves'){
+    dst.moves={}
+    for(let [id,m] of Object.entries(src.moves))if(/^[a-z]+_[가-힣 ·]+$/.test(id)&&Array.isArray(m)&&m.slice(0,2).every(Number.isFinite)&&m.length>=2)dst.moves[id]=[...m.slice(0,2),!!m[2]]
+   }else{
+    let [l,h]=({park:[1,2],pitch:[.7,2.6],eave:[.15,.8],split:[2.8,3.4],back:[3.1,3.9],roof:[0,4],win:[0,2]})[field]||[0,mats[field].length-1]
+    if(!Number.isFinite(src[field])||src[field]<l||src[field]>h||(!(field==='split'||field==='back'||field==='pitch'||field==='eave')&&!Number.isInteger(src[field])))throw Error()
+    dst[field]=src[field]
+   }
+  }
+ }
+ return fresh
+}
+try{doc=safe(JSON.parse(localStorage.getItem(key)))}catch{}
+let savedLocally=false
+function save(){try{localStorage.setItem(key,JSON.stringify(doc));savedLocally=true}catch{savedLocally=false}$('undo').disabled=!prev.length;$('redo').disabled=!next.length;$('title').value=doc.title}
+function push(before=doc){prev.push(clone(before));if(prev.length>60)prev.shift();next=[]}
+function undo(redo=false){let a=redo?next:prev,b=redo?prev:next;if(!a.length)return;b.push(doc);doc=a.pop();sel='';refresh()}
+function tip(msg){let t=$('toast');t.style.display='block';t.textContent=msg;clearTimeout(timer);timer=setTimeout(()=>t.style.display='none',2850)}
+function viewinfo(m,w,h,exp=false){
+ let plan=m==='plan',walk=m==='walk',az=plan?0:exp?(m==='in'?-.28:-.61):angle,el=plan?PI/2:exp?(m==='in'?1.04:.48):pitch
+ let at=walk?eye:plan?[2,0,4.5]:m==='in'?[3.55,.5,4.22]:[2,1.15,4.45]
+ let scale=plan?min(w/18.7,h/17.5):min(w/23.7,h/16.1)
+ if(m==='in')scale*=1.2
+ if(!exp&&!walk){scale*=zoom;at=[at[0]+pan[0],at[1],at[2]+pan[1]]}
+ return {az,el,at,scale,walk,plan,style:exp||plan?'real':style,eye:at.map((u,i)=>u+50*[sin(az)*cos(el),sin(el),cos(az)*cos(el)][i])}
+}
+function tag(cx,x,y,msg,r,fill='#ffffffed',fg='#1b3b34'){
+ cx.save();cx.font='bold '+r+'px "Malgun Gothic",sans-serif';let w=cx.measureText(msg).width+r*.94
+ cx.fillStyle=fill;cx.beginPath();cx.roundRect(x-w/2,y-r*.83,w,r*1.66,r*.34);cx.fill();cx.textAlign='center';cx.textBaseline='middle';cx.fillStyle=fg;cx.fillText(msg,x,y+.035*r);cx.restore()
+}
+function overlay(canvas,camera,s,model,exp=false){
+ let cx=canvas.getContext('2d'),p=(x,z)=>camera.pos([x,0,z]),r=exp?canvas.width/57:clamp(cv.clientWidth/57,11,15)*ratio
+ if(!exp&&sel){
+  let i=model.items.find(i=>i.id===sel&&!i.hide)
+  if(i){
+   let [x,y]=p(i.x,i.z),[X,Y]=p(i.x+i.w,i.z+i.d)
+   cx.strokeStyle='#dc6a26';cx.fillStyle='#f59d4328';cx.lineWidth=r*.23;cx.fillRect(x,y,X-x,Y-y);cx.strokeRect(x,y,X-x,Y-y)
+  }
+ }
+ if(!sel||exp)for(let [k,x,z,w,d] of layout(s)){
+  let [u,v]=p(x+w*.5,z+d*(k==='living'?.76:.52))
+  tag(cx,u,v,roomsKR[k],k==='entry'||k==='bath'?r*.86:r)
+ }
+ let [X,Y]=p(-2.03,4.96);tag(cx,X,Y,'주차 '+s.park+'대',r)
+ if(exp||route){
+  let pts=[[-1.02,2.3],[-1.02,-.74],[s.split+.75,-.74],[s.split+.75,.6]].map(t=>p(...t))
+  cx.strokeStyle='#fff';cx.lineWidth=r*.38;cx.beginPath();pts.forEach(([x,y])=>cx.lineTo(x,y));cx.stroke()
+  cx.strokeStyle='#ce5a25';cx.setLineDash([r*.44,r*.3]);cx.lineWidth=r*.23;cx.stroke();cx.setLineDash([])
+  for(let [x,y] of [pts[0],pts[3]]){cx.beginPath();cx.arc(x,y,r*.39,0,PI*2);cx.fillStyle='#ce5a25';cx.fill()}
+ }
+}
+function paint(quick=false){
+ let W=cv.clientWidth,H=cv.clientHeight
+ if(!W||!scene)return
+ ratio=quick?min(.77,570/max(W,H)):min(2.2,1780/max(W,H),Math.sqrt(2120000/(W*H)))
+ let w=Math.round(W*ratio),h=Math.round(H*ratio),v=viewinfo(mode,w,h);v.quick=quick
+ cam=render(cv,scene,v,w,h)
+ if(mode==='plan')overlay(cv,cam,current(),scene)
+ $('needle').style.transform='rotate('+(mode==='plan'?0:angle)+'rad)'
+}
+function draw(quick=false){
+ cancelAnimationFrame(frame);clearTimeout(hiq);frame=requestAnimationFrame(()=>paint(quick))
+ if(quick)hiq=setTimeout(()=>draw(false),125)
+}
+function fit(){
+ zoom=1;pan=[0,0];angle=mode==='in'?-.38:-.59;pitch=mode==='in'?1.03:.48
+ if(mode==='walk'){angle=PI;pitch=.105;eye=[current().split+.75,1.55,.62]}
+}
+function changeMode(v,keep=false){
+ mode=v;route=false;sel=''
+ if(!keep)fit()
+ refresh()
+}
+function refresh(reset=false){
+ let s=current()
+ scene=build(s,mode)
+ if(mode==='walk'&&!eye)fit()
+ save();chromeUI();panel(reset);draw()
+}
+function chromeUI(){
+ const s=current()
+ $('stage').className=mode
+ $('plans').innerHTML=['A','B'].map(k=>btn('sel:'+k,k+'안',k===doc.sel?'on':'')).join('')+btn('copy','','','copy',other()+'안으로 복제')
+ $('views').innerHTML=Object.entries(modes).map(([k,t])=>btn('view:'+k,t,k===mode?'on':'',k)).join('')
+ $('visual').innerHTML=Object.entries(styles).map(([k,t])=>btn('style:'+k,t,style===k?'on':'')).join('')
+ $('visual').hidden=mode==='plan'
+ $('visual').style.display=mode==='plan'||mode==='walk'?'none':'flex'
+ $('compass').innerHTML='N<svg id="needle" width="27" height="29" viewBox="0 0 24 28"><path d="M12 1L3 25l9-6 9 6z" fill="#215349"/><path d="M12 1v18l9 6z" fill="#80a89a"/></svg>'
+ $('tabs').innerHTML=Object.entries(tabs).map(([k,t])=>btn('tab:'+k,t,k===tab?'current':'',k)).join('')
+ $('hints').innerHTML=ic('pointer',16)+(mode==='plan'?'가구를 끌어서 이동  ·  빈 곳을 끌어 화면 이동':'드래그로 회전  ·  휠로 확대')
+ $('steps').innerHTML=mode==='walk'?btn('step:l','왼쪽')+btn('step:u','전진')+btn('step:d','후진')+btn('step:r','오른쪽')+btn('view:in','나가기'):''
+ $('total').innerHTML='<span>단층 <b>72 ㎡</b></span><span>주차 <b>'+s.park+'대</b></span><span>공간 <b>6개</b></span>'
+}
+function sec(t,html,first=false){return '<div class="section'+(first?' first':'')+'"><h3>'+t+'</h3>'+html+'</div>'}
+function hint(t,msg){return '<div class="hint"><b>'+t+'</b>'+msg+'</div>'}
+function check(k,label){return '<label class="check">'+label+'<input type="checkbox" data-key="'+k+'" '+(current()[k]?'checked':'')+'></label>'}
+function range(k,t,l,h,step=.1){
+ let val=current()[k]
+ return '<label class="range" for="r'+k+'">'+t+'<output>'+val.toFixed(2)+' m</output></label><input type="range" min="'+l+'" max="'+h+'" step="'+step+'" data-key="'+k+'" value="'+val+'" id="r'+k+'">'
+}
+function choice(k,list,n,keys=null){
+ return '<div class="choices" style="--n:'+n+'">'+list.map((t,i)=>{let v=keys?keys[i]:i;return btn('set:'+k+':'+v,t,current()[k]===v?'active':'')}).join('')+'</div>'
+}
+function swatches(k,title){
+ return sec(title+'<small>'+mats[k][current()[k]][0]+'</small>','<div class="choices" style="--n:'+(k==='trim'?4:3)+'">'+mats[k].map(([t,co],i)=>{
+  let [c,m]=co.split('|'),bg=c
+  if(['wood','metal','oak','walnut'].includes(m))bg='repeating-linear-gradient(90deg,#ffffff12 0 5px,#0002 5px 6px,#0001 6px 11px,#0003 11px 12px),'+c
+  else if(['stone','brick','tile','shingle'].includes(m))bg='repeating-linear-gradient(0deg,#fffc 0 1px,transparent 1px 8px),repeating-linear-gradient(90deg,#ffffff57 0 1px,transparent 1px 15px),'+c
+  return btn('set:'+k+':'+i,'<span style="background:'+bg+'"></span>'+t,'swatch '+(current()[k]===i?'active':''),'',t)
+ }).join('')+'</div>',k==='wall')
+}
+function shape(i){
+ let roofPath=['M5 22L23 6l30 6 18 16-30-6L23 6 5 22','M4 18 18 5h40l12 13H34L18 5','M4 13L36 6l35 8-34 7z','M4 20L36 4l35 7-35 16z','M4 22L23 7l25 3 23 15-35 6z'][i]
+ let arr=[
+ '<path fill="#c7d6ce" d="M37 21l31 6v9l-31 5z"/><path d="M6 21L22 7l16 14v20L6 34Z" fill="#f5f8f3"/><path fill="#739987" d="M5 21L22 6l30 5 17 15-31-5L22 6Z"/>',
+ '<path d="M6 21l30 6 31-7v14l-31 7-30-7Z" fill="#d5e2d9"/><path d="M35 27L51 12l16 8v14l-32 7Z" fill="#fff"/><path fill="#739987" d="M4 21L20 6l31 6-16 15Z"/>',
+ '<path d="M6 16l30 6 31-6v18l-31 7-30-7Z" fill="#d9e5dc"/><path d="M5 16L36 9l32 7-32 7Z" fill="#82a697"/>',
+ '<path d="M6 22L36 6l31 6v22l-31 7-30-7Z" fill="#d9e5dc"/><path d="M4 22L36 6l33 6-33 16Z" fill="#739987"/>',
+ '<path d="M6 21l30 6 31-6v13l-31 7-30-7Z" fill="#d9e5dc"/><path d="M4 21L21 7l30 6 18 8-33 6Z" fill="#82a697"/><path fill="#b9cfc0" d="M36 27l15-14 18 8Z"/>'
+ ]
+ return '<svg viewBox="0 0 74 46" stroke="#2e5e50" stroke-width="1.4" stroke-linejoin="round">'+arr[i]+'<path d="M36 27v14M14 36v-9l8 2v9M46 30l12-3v6l-12 3Z" fill="#577c6f"/></svg>'
+}
+function panel(reset=false){
+ let s=current(),p=$('pane'),scroll=reset?0:p.scrollTop,txt=''
+ if(mode==='walk'){
+  txt='<h1>집 안에서 살아 보기</h1><p>화면을 끌어 시선을 바꿉니다. 이동 버튼을 누르거나 키보드 방향키와 W·A·S·D 키를 사용하세요.</p>'+sec('시작 위치','<div class="choices" style="--n:2">'+['현관','거실','주방·식당','작업실','침실','주차장'].map((t,i)=>btn('jump:'+i,t)).join('')+'</div>')+sec('앉아서 바라보기',btn('seat:kitchen','식탁에 앉기','secondary')+btn('seat:study','작업대에 앉기','secondary'))+hint('창가를 누구에게 줄까요?','식탁과 작업대에서 각각 무엇이 보이는지 확인하고 두 안을 비교해 보세요.')+'<p style="margin-top:16px">벽을 기준으로 이동합니다. 유리와 문짝은 시야와 이동을 위해 생략했습니다.</p>'+btn('view:in','입체 모형으로 돌아가기','primary')
+ }else if(tab==='out'){
+  txt='<div class="row"><h1>집 모양 바꾸기</h1>'+btn('themes','추천 조합','secondary')+'</div>'+
+  sec('지붕 형태','<div class="choices">'+roofs.map((t,i)=>btn('set:roof:'+i,shape(i)+t,'shape '+(i===s.roof?'active':''),'',t)).join('')+'</div>'+(s.roof!==2?range('pitch','지붕 높이',.7,2.6):'')+range('eave','처마 내민 길이',.15,.8,.05),true)+
+  sec('창 크기',choice('win',['아담하게','기본형','넓게'],3))+
+  sec('입면 요소',check('accent','전면 목재 포인트')+check('awning','데크 위 퍼걸러')+check('chimney','굴뚝'))+btn('tab:mat','외장재와 색상 고르기','secondary')
+ }else if(tab==='mat'){
+  txt='<h1>재료와 색</h1><p>재료를 선택하면 해당 부분이 보이는 화면으로 바뀝니다.</p>'+swatches('wall','외벽')+swatches('roofMat','지붕 마감')+swatches('trim','창호 프레임')+swatches('floor','실내 바닥')+swatches('inside','실내 벽')+hint('같은 집, 다른 분위기','A안을 B안에 복제하고 외벽 재료만 바꿔 보세요. 어떤 재료에서 창과 지붕의 윤곽이 잘 드러나나요?')
+ }else if(tab==='yard'){
+  txt='<h1>주차와 마당</h1>'+sec('주차 대수',choice('park',['1대','2대'],2,[1,2])+check('carport','주차장 지붕')+btn('route',route?'외관으로 돌아가기':'주차장에서 현관까지 보기','secondary'),true)+
+   sec('마당 꾸미기',choice('garden',['잔디 정원','텃밭','돌 정원'],3,['lawn','veg','stone'])+check('deck','목재 데크'))+hint('비 오는 날 장을 보고 왔다면','북쪽 도로에서 들어와 차를 세우고 현관으로 이동하세요. 주차 공간을 늘리면 마당의 어느 부분이 달라지나요?')+btn('jump:5','주차장에서 걸어 보기','primary')+'<p style="margin-top:15px">학습용 구획은 한 대당 2.7 × 5.1 m입니다. 실제 대지의 법규와 차량 회전 반경은 별도로 검토해야 합니다.</p>'
+ }else{
+  let item=scene.items.find(i=>i.id===sel)
+  txt='<h1>내부 공간 구성</h1><p>평면에서 가구를 끌어 옮기거나 아래에서 선택하세요.</p>'+
+   sec('남쪽 마당을 향한 공간',choice('swap',['주방·식당','작업실'],2,[false,true])+range('split','서쪽 방 너비',2.8,3.4)+range('back','북쪽 방 깊이',3.1,3.9)+'<p style="margin-top:10px">작업실 '+(s.split*(s.swap?7-s.back:s.back)).toFixed(1)+' ㎡ · 주방과 식당 '+(s.split*(s.swap?s.back:7-s.back)).toFixed(1)+' ㎡</p>',true)+
+   sec('가구 배치',btn('view:plan','평면에서 배치','framed')+' '+btn('view:in','입체로 확인','framed')+'<div class="move">'+scene.items.map(i=>btn('item:'+i.id,(i.hide?'＋ ':'')+i.label,sel===i.id?'active':'','',roomsKR[i.type]+' · '+i.label)).join('')+'</div>')
+   if(item)txt+=sec(roomsKR[item.type]+' · '+item.label,(item.hide?'':choice('nudge',['왼쪽','오른쪽','위','아래'],4,['left','right','up','down']))+btn('toggle',item.hide?'가구 다시 놓기':'가구 숨기기','secondary')+btn('resetItem','원래 위치로','secondary'))
+   else txt+=hint('사람이 지나는 길','문과 가구가 겹치거나 통로가 막히지 않는지 평면에서 확인해 보세요.')
+ }
+ p.innerHTML=txt;p.scrollTop=scroll
+}
+function update(k,v){
+ let s=current()
+ if(s[k]===v&&!mats[k])return
+ push();s[k]=v
+ let target=mats[k]?(k==='floor'||k==='inside'?'in':'out'):tab==='out'?'out':k==='swap'?'plan':k==='carport'?'out':mode
+ if(target!==mode){mode=target;fit();route=false}
+ if(mats[k])style='real'
+ if(k==='swap'){sel=''}
+ refresh()
+}
+function shiftObj(i,x,z){
+ current().moves[i.id]=[clamp(Math.round(x*20)/20,i.bounds[0],i.bounds[1]),clamp(Math.round(z*20)/20,i.bounds[2],i.bounds[3]),i.hide]
+}
+function place(k,seat=false){
+ mode='walk';route=false;style='real';fit()
+ let s=current(),a=s.split,b=s.back
+ let loc=[[a+.75,.69,PI],[a+.78,6,-PI/2],[1,0,0],[1,0,0],[a+3.6,b-.56,0],[-.98,2.72,0]][k]
+ if(k===2||k===3){
+  let type=k===2?'kitchen':'study',[_,x,z,W,D]=layout(s).find(i=>i[0]===type),w=W-.2,d=D-.2
+  let item=scene.items.find(i=>i.type===type&&i.label.startsWith(type==='study'?'작업대':'식탁'))
+  let u=seat?(type==='kitchen'?.655+(w-.655)*.57+.31:w/2)+(item?.dx||0):w*.55
+  let v=seat?(type==='kitchen'?1.738+(d-3)*.16:1.26):d-.62
+  loc=[x+.1+u,z+.1+(z>0?d-v:v)+(seat?(item?.dz||0):0),z>0?PI:0]
+  if(seat&&item?.hide){item.hide=false;push();s.moves[item.id]=[item.dx,item.dz,false]}
+ }
+ eye=[loc[0],seat?1.18:k===5?1.36:1.55,loc[1]];angle=loc[2];pitch=seat?.14:.105
+ refresh(true)
+}
+function step(dir){
+ if(mode!=='walk')return
+ if(dir==='l'||dir==='r')angle+=dir==='l'?.13:-.13
+ else{
+  let d=dir==='u'?-.16:.16
+  let x=eye[0]+sin(angle)*d,z=eye[2]+cos(angle)*d
+  let blocked=(x,z)=>x< -6.48||x>10.48||z< -2.46||z>11.46||scene.walls.some(([l,t,r,b])=>x>l-.13&&x<r+.13&&z>t-.13&&z<b+.13)||Array.from({length:current().park},(_,n)=>-2.1-2.7*n).some(a=>abs(x-a)<1.01&&z>-.34&&z<4.12)
+  if(!blocked(x,eye[2]))eye[0]=x
+  if(!blocked(eye[0],z))eye[2]=z
+  eye[1]=eye[0]<0||eye[2]<0?1.36:1.55
+ }
+ draw(true)
+}
+function show(title,body,wide=false){
+ dlg.className=wide?'wider':''
+ dlg.innerHTML='<div class="row"><h2>'+title+'</h2>'+btn('close','','','close','닫기')+'</div>'+body
+ if(!dlg.open)dlg.showModal()
+}
+function capture(s,m,w,h){
+ let c=document.createElement('canvas'),sc=build(s,m),v=viewinfo(m,w,h,true),camera=render(c,sc,v,w,h)
+ if(v.plan)overlay(c,camera,s,sc,true)
+ return c
+}
+function compare(m='out'){
+ show('A안과 B안 비교','<div class="row" style="justify-content:flex-start;margin-bottom:12px">'+['out','in','plan'].map(k=>btn('compare:'+k,modes[k],m===k?'primary':'framed')).join('')+'</div><div class="twocol">'+['A','B'].map(k=>{
+  let s=doc[k]
+  return '<div><img alt="'+k+'안" src="'+capture(s,m,810,570).toDataURL()+'"><h3>'+k+'안 · '+roofs[s.roof]+'</h3><p>'+mats.wall[s.wall][0]+' / '+mats.roofMat[s.roofMat][0]+' / '+mats.floor[s.floor][0]+'<br>남쪽 '+(s.swap?'작업실':'주방·식당')+' · 주차 '+s.park+'대</p>'+btn('sel:'+k,k+'안 편집하기','secondary')+'</div>'
+ }).join('')+'</div><p>두 안 모두 9 × 8 m 단층입니다. '+(doc.A.swap===doc.B.swap?'남쪽 방의 쓰임은 같습니다. 외관이나 동선에서 달라진 점을 찾아보세요.':'남쪽 방의 쓰임이 다릅니다. 주방과 작업실 중 어느 쪽에서 마당을 보는 시간이 더 길까요?')+' 선택한 안의 편집 버튼을 누르고 ‘작품 저장’에 이유를 적어 보세요.</p>',true)
+}
+function download(name,blob){
+ let a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),20000)
+}
+function sheet(){
+ let c=document.createElement('canvas');c.width=2400;c.height=1697
+ let ctx=c.getContext('2d')
+ function text(x,y,t,size,b=true,color='#1b463b',w=2200){ctx.fillStyle=color;ctx.font=(b?'bold ':'')+size+'px "Malgun Gothic",sans-serif';ctx.fillText(t,x,y,w)}
+ ctx.fillStyle='#f9faf6';ctx.fillRect(0,0,2400,1697);text(86,108,doc.title,63)
+ text(86,173,'마당집 스튜디오     /     단층 전원주택     9 × 8 m      72 ㎡     /     선택한 안   '+doc.sel,30,false)
+ for(let [n,k] of ['A','B'].entries()){
+  let s=doc[k],x=86+n*1140
+  text(x,268,k+'안    '+roofs[s.roof]+'   ·   남쪽 '+(s.swap?'작업실':'주방·식당')+'   ·   주차 '+s.park+'대',38)
+  ctx.fillStyle='#e8eee8';ctx.fillRect(x,300,1074,638)
+  ctx.drawImage(capture(s,'out',1280,760),x,300,1074,638)
+  ctx.drawImage(capture(s,'plan',750,606),x,955,595,481)
+  ctx.drawImage(capture(s,'in',810,650),x+600,985,474,380)
+  text(x,1488,[mats.wall[s.wall][0],mats.roofMat[s.roofMat][0],mats.floor[s.floor][0]].join('     /     '),30)
+ }
+ text(86,1559,'선택 이유',32);let lines=[''];ctx.font='29px "Malgun Gothic",sans-serif'
+ for(let l of current().note){if(l==='\n'||ctx.measureText(lines.at(-1)+l).width>1940)lines.push('');if(l!=='\n')lines[lines.length-1]+=l}
+ lines.slice(0,3).forEach((l,i)=>text(301,1559+i*42,l,29,false))
+ c.toBlob(b=>download(doc.title+'_설계비교.png',b))
+}
+function classGuide(){
+ show('1학년 설계 실습', '<div class="lesson"><strong>남쪽 마당을 어느 방에서 볼까요?</strong><p>집에서 요리하고 그림도 그리는 사람을 위해 72㎡ 단층집을 설계합니다. 어느 일을 할 때 마당을 더 자주 보고 싶을까요?</p></div>'+
+ '<ol class="lessonsteps"><li><b>기준안 만들기</b><br>A안의 평면에서 ‘남쪽 마당을 향한 공간’을 주방·식당으로 정하세요.</li>'+
+ '<li><b>한 가지만 바꾸기</b><br>B안 오른쪽의 복제 버튼으로 B안을 만든 뒤, 남쪽 공간을 작업실로 바꾸세요. 복제하면 이전 B안을 덮어씁니다.</li>'+
+ '<li><b>생활 장면 비교하기</b><br>‘걷기’에서 식탁과 작업대에 앉아 보세요. 두 안에서 보이는 풍경과 현관에서 각 방까지 걷는 길이 어떻게 다른가요?</li>'+
+ '<li><b>한 안 고르기</b><br>‘두 안 비교’에서 평면을 보고 한 안을 선택하세요. ‘작품 저장’에 좋아진 점과 아쉬운 점을 한 가지씩 쓰고 A4 비교판을 저장하세요.</li></ol>'+
+ '<div class="lessonbuttons">'+btn('studyplan','평면에서 시작하기','primary')+btn('manual','조작 방법','framed')+'</div>')
+}
+function saveDialog(){
+ show('작품 저장','<p>'+(savedLocally?'두 안은 이 브라우저에 자동 저장됩니다.':'<span class="netwarn">자동 저장을 사용할 수 없습니다. 설계 파일을 저장해 주세요.</span>')+' 교수님께 자동으로 제출되지는 않습니다. 다른 기기에서 이어서 작업하려면 설계 파일을 저장한 뒤 불러오세요.</p><h3>작품 이름</h3><input id="newName" maxlength="24" aria-label="작품 이름"><h3>'+doc.sel+'안을 선택한 이유</h3><textarea rows="3" maxlength="120" id="note" placeholder="누구를 위해 무엇을 바꿨나요? 좋아진 점과 아쉬운 점을 써 보세요."></textarea><div class="row">'+btn('sheet','A4 비교판 저장 · PNG','primary')+btn('json','설계 파일 저장 · JSON','framed')+'</div>'+btn('import','설계 파일 불러오기','framed wide')+'<p>수업용 개념설계입니다. 면적은 벽 두께를 무시한 기준이며 구조·일조·법규 적합성을 판정하지 않습니다.</p>')
+ $('newName').value=doc.title;$('note').value=current().note
+}
+function keepNote(){if(dlg.open&&$('note')){let t=$('newName').value.trim()||'나의 전원주택';if(t!==doc.title||$('note').value!==current().note){push();doc.title=t;current().note=$('note').value;save()}}}
+dlg.addEventListener('cancel',keepNote)
+function action(a){
+ let [cmd,k,v]=a.split(':'),s=current(),i=scene.items.find(o=>o.id===sel)
+ if(cmd==='close'){keepNote();dlg.close()}
+ if(cmd==='compare')compare(k)
+ if(cmd==='save')saveDialog()
+ if(cmd==='sheet'){keepNote();sheet()}
+ if(cmd==='json'){keepNote();download(doc.title+'_설계.json',new Blob([JSON.stringify(doc)],{type:'application/json'}))}
+ if(cmd==='import'){$('load').click()}
+ if(cmd==='themes'){
+  show('추천 디자인 조합','<p>현재 실내 배치와 마당을 유지하면서 지붕과 재료를 한꺼번에 바꿉니다.</p>'+preset.map(([t,r,w,m],i)=>btn('preset:'+i,shape(r)+'<span>'+t+' · '+mats.wall[w][0]+'</span>','framed wide','',t)).join(''))
+  dlg.querySelectorAll('svg[viewBox="0 0 74 46"]').forEach(x=>x.setAttribute('width',65))
+ }
+ if(cmd==='preset'){
+  let [t,roof,wall,roofMat,floor,trim,inside,win,awning,chimney]=preset[+k]
+  push();Object.assign(s,{roof,wall,roofMat,floor,trim,inside,win,awning,chimney,accent:k==='0'||k==='3'});style='real';dlg.close();changeMode('out')
+ }
+ if(cmd==='rename'){$('title').focus();$('title').select()}
+ if(cmd==='undo'||cmd==='redo')undo(cmd==='redo')
+ if(cmd==='help')classGuide()
+ if(cmd==='studyplan'){dlg.close();action('sel:A');action('tab:sofa')}
+ if(cmd==='manual')show('마당집 스튜디오 사용법','<h3>1. 외관과 재료를 골라 보세요.</h3><p>화면을 끌면 회전하고 두 손가락이나 마우스 휠로 확대합니다. 도형과 재료, 주차 공간은 모두 바꿀 수 있습니다.</p><h3>2. 내 생활에 맞게 공간을 조절하세요.</h3><p>실내 탭에서 남쪽 방을 고르고 너비와 깊이를 조절합니다. 평면에서 가구를 끌어 놓으세요. 걷기에서 집 안을 둘러보고 식탁에도 앉아 보세요.</p><h3>3. 두 가지 선택을 비교해 보세요.</h3><p>왼쪽 위 복제 버튼으로 다른 안을 만든 후 한 요소만 바꿔 보세요. 두 안 비교에서 확인하고 작품 저장에서 제출용 비교판을 만듭니다.</p>'+btn('reset','처음 예시로 복원','framed'))
+ if(cmd==='reset'){push();doc=init();dlg.close();tab='out';style='real';changeMode('out');tip('예시로 복원했습니다. 실행 취소로 되돌릴 수 있습니다.')}
+ if(cmd==='sel'){doc.sel=k;sel='';if(dlg.open)dlg.close();refresh()}
+ if(cmd==='copy'){push();doc[other()]=clone(s);doc.sel=other();sel='';refresh();tip(doc.sel+'안으로 복제했습니다. 실행 취소로 되돌릴 수 있어요.')}
+ if(cmd==='view'){if(k==='plan'||k==='in')tab='sofa';if(k==='out'&&tab==='sofa')tab='out';changeMode(k)}
+ if(cmd==='style'){style=k;chromeUI();draw()}
+ if(cmd==='tab'){
+  tab=k;sel='';route=false
+  let target=k==='sofa'?'plan':k==='mat'&&mode==='in'?'in':'out'
+  if(target!==mode||k==='yard'||k==='out'){mode=target;fit()}
+  if(k==='yard'){angle=-2.56;pitch=.67}
+  refresh(true)
+ }
+ if(cmd==='set')update(k,v==='true'?true:v==='false'?false:isNaN(+v)?v:+v)
+ if(cmd==='step')step(k)
+ if(cmd==='jump')place(+k)
+ if(cmd==='seat')place(k==='study'?3:2,true)
+ if(cmd==='route'){if(route){changeMode('out')}else{mode='plan';route=true;sel='';fit();refresh();tip('주차한 차 옆에서 현관까지의 예시 경로입니다.')}}
+ if(cmd==='item'){
+  if(mode!=='plan'){mode='plan';fit();scene=build(s,mode);chromeUI()}
+  sel=k===sel?'':k;panel();draw();if(sel)$('pane').scrollTop=$('pane').scrollHeight
+ }
+ if(cmd==='toggle'&&i){push();s.moves[sel]=[i.dx,i.dz,!i.hide];refresh()}
+ if(cmd==='resetItem'&&i){push();delete s.moves[sel];refresh()}
+ if(cmd==='nudge'&&i){push();shiftObj(i,i.dx+(k==='left'?-.1:k==='right'?.1:0),i.dz+(k==='up'?-.1:k==='down'?.1:0));refresh()}
+ if(cmd==='fit'){fit();draw()}
+ if(cmd==='expand'){document.body.classList.toggle('open');draw()}
+ if(cmd==='plus'||cmd==='minus'){zoom=clamp(zoom*(cmd==='plus'?1.17:1/1.17),.57,3);draw()}
+}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-a]');if(b)action(b.dataset.a)})
+$('load').onchange=async e=>{let file=e.target.files[0];if(!file)return
+ try{if(file.size>300000)throw Error();let obj=safe(JSON.parse(await file.text()));push();doc=obj;dlg.close();tab='out';changeMode('out');tip('저장된 설계를 열었습니다.')}catch{dlg.close();tip('읽을 수 없는 설계 파일입니다.')}e.target.value=''
+}
+$('title').onchange=e=>{push();doc.title=e.target.value.trim()||'나의 전원주택';save()}
+$('pane').addEventListener('input',e=>{
+ let el=e.target,k=el.dataset.key
+ if(el.type!=='range')return
+ if(!rangeStart)rangeStart=clone(doc)
+ current()[k]=+el.value
+ el.previousSibling.querySelector('output').textContent=(+el.value).toFixed(2)+' m'
+ scene=build(current(),mode);draw(true)
+})
+$('pane').addEventListener('change',e=>{
+ let el=e.target
+ if(el.type==='checkbox')update(el.dataset.key,el.checked)
+ if(el.type==='range'){if(rangeStart)push(rangeStart);rangeStart=null;refresh()}
+})
+document.addEventListener('keydown',e=>{
+ if(dlg.open||['TEXTAREA','INPUT'].includes(e.target.tagName))return
+ if((e.ctrlKey||e.metaKey)&&['z','y'].includes(e.key)){e.preventDefault();undo(e.shiftKey||e.key==='y');return}
+ if(e.key==='Escape'){document.body.classList.remove('open');draw()}
+ if(mode==='walk'){let dir=({ArrowUp:'u',ArrowDown:'d',ArrowLeft:'l',ArrowRight:'r',w:'u',s:'d',a:'l',d:'r'})[e.key];if(dir){e.preventDefault();step(dir)}}
+})
+let pts=new Map(),pinch=0
+function separation(){let [a,b]=[...pts.values()];return Math.hypot(a[0]-b[0],a[1]-b[1])}
+cv.onpointerdown=e=>{
+ cv.setPointerCapture(e.pointerId)
+ pts.set(e.pointerId,[e.clientX,e.clientY])
+ if(pts.size>1){pinch=separation();drag=null;return}
+ let target=null,sc=viewinfo(mode,cv.width,cv.height).scale/ratio
+ if(mode==='plan'&&tab==='sofa'){
+  let view=viewinfo(mode,cv.width,cv.height),x=(e.offsetX-cv.clientWidth/2)/sc+view.at[0],z=(e.offsetY-cv.clientHeight/2)/sc+view.at[2]
+  target=scene.items.find(i=>!i.hide&&x>=i.x-.05&&x<=i.x+i.w+.05&&z>=i.z-.05&&z<=i.z+i.d+.05)
+  sel=target?.id||'';panel();draw()
+ }
+ drag={x:e.clientX,y:e.clientY,pitch,angle,pan,sc,target}
+}
+cv.onpointermove=e=>{
+ if(!pts.has(e.pointerId))return
+ pts.set(e.pointerId,[e.clientX,e.clientY])
+ if(pts.size>1){let d=separation();if(mode!=='walk')zoom=clamp(zoom*d/max(pinch,1),.57,3);pinch=d;draw(true);return}
+ if(!drag)return
+ let dx=e.clientX-drag.x,dy=e.clientY-drag.y
+ if(mode==='plan'){
+  if(drag.target){
+   if(!drag.saved){push();drag.saved=true}
+   let o=drag.target
+   shiftObj(o,o.dx+dx/drag.sc,o.dz+dy/drag.sc);scene=build(current(),mode)
+  }else pan=[drag.pan[0]-dx/drag.sc,drag.pan[1]-dy/drag.sc]
+ }else{
+  angle=drag.angle-dx*.009
+  pitch=mode==='walk'?clamp(drag.pitch-dy*.007,-1.12,1.18):clamp(drag.pitch+dy*.007,.085,1.55)
+ }
+ draw(true)
+}
+cv.onlostpointercapture=cv.onpointerup=cv.onpointercancel=e=>{pts.delete(e.pointerId);if(drag?.saved)save();drag=null;draw()}
+cv.onwheel=e=>{e.preventDefault();if(mode==='walk')step(e.deltaY>0?'d':'u');else{zoom=clamp(zoom*Math.exp(-e.deltaY*.001),.57,3);draw(true)}}
+let hold
+$('steps').onpointerdown=e=>{let b=e.target.closest('[data-a]');if(!b?.dataset.a.startsWith('step:'))return;clearInterval(hold);let dir=b.dataset.a.split(':')[1];hold=setInterval(()=>step(dir),95)}
+window.addEventListener('pointerup',()=>clearInterval(hold));window.addEventListener('pointercancel',()=>clearInterval(hold));window.addEventListener('blur',()=>clearInterval(hold))
+fit();refresh();new ResizeObserver(()=>draw()).observe($('stage'))
+
+</script></body></html>
